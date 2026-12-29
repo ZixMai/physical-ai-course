@@ -1,0 +1,151 @@
+policy,episode,seed,steps,success,outcome
+rl,1,1303213504,26,1,success
+rl,2,648491356,76,1,success
+rl,3,118207333,27,1,success
+rl,4,2129740257,600,0,cube dropped after lift
+rl,5,511579848,21,1,success
+rl,6,922722529,218,1,success
+rl,7,599927259,77,1,success
+rl,8,386407839,600,0,cube not lifted
+rl,9,390521049,28,1,success
+rl,10,804619187,24,1,success
+rl,11,1426898448,26,1,success
+rl,12,254654445,27,1,success
+rl,13,1835587189,26,1,success
+rl,14,1099784968,25,1,success
+rl,15,233585288,23,1,success
+rl,16,772563120,127,1,success
+rl,17,550299205,58,1,success
+rl,18,1045734978,28,1,success
+rl,19,847796235,29,1,success
+rl,20,2117402635,32,1,success
+rl,21,1245324437,21,1,success
+rl,22,2044257239,27,1,success
+rl,23,566464740,24,1,success
+rl,24,45667066,130,1,success
+rl,25,1472187878,83,1,success
+rl,26,1046578482,23,1,success
+rl,27,865691966,28,1,success
+rl,28,86866247,24,1,success
+rl,29,890450790,112,1,success
+rl,30,531089297,27,1,success
+rl,31,143448766,28,1,success
+rl,32,1627961829,20,1,success
+rl,33,1757715571,27,1,success
+rl,34,158804326,23,1,success
+rl,35,1740151796,63,1,success
+rl,36,1784518187,77,1,success
+rl,37,1118561824,23,1,success
+rl,38,513479273,18,1,success
+rl,39,2034776708,23,1,success
+rl,40,1355844109,25,1,success
+rl,41,1231448363,30,1,success
+rl,42,1023174740,91,1,success
+rl,43,1079293000,26,1,success
+rl,44,1741413351,127,1,success
+rl,45,416998126,31,1,success
+rl,46,513071387,89,1,success
+rl,47,1771063218,57,1,success
+rl,48,2020134935,27,1,success
+rl,49,1209630132,39,1,success
+rl,50,734566484,20,1,success
+bc_10k,1,1303213504,113,1,success
+bc_10k,2,648491356,50,1,success
+bc_10k,3,118207333,191,1,success
+bc_10k,4,2129740257,79,1,success
+bc_10k,5,511579848,23,1,success
+bc_10k,6,922722529,600,0,cube dropped after lift
+bc_10k,7,599927259,112,1,success
+bc_10k,8,386407839,153,1,success
+bc_10k,9,390521049,28,1,success
+bc_10k,10,804619187,30,1,success
+bc_10k,11,1426898448,62,1,success
+bc_10k,12,254654445,29,1,success
+bc_10k,13,1835587189,205,1,success
+bc_10k,14,1099784968,140,1,success
+bc_10k,15,233585288,85,1,success
+bc_10k,16,772563120,110,1,success
+bc_10k,17,550299205,168,1,success
+bc_10k,18,1045734978,30,1,success
+bc_10k,19,847796235,30,1,success
+bc_10k,20,2117402635,35,1,success
+bc_10k,21,1245324437,21,1,success
+bc_10k,22,2044257239,145,1,success
+bc_10k,23,566464740,64,1,success
+bc_10k,24,45667066,257,1,success
+bc_10k,25,1472187878,108,1,success
+bc_10k,26,1046578482,110,1,success
+bc_10k,27,865691966,30,1,success
+bc_10k,28,86866247,156,1,success
+bc_10k,29,890450790,88,1,success
+bc_10k,30,531089297,26,1,success
+bc_10k,31,143448766,60,1,success
+bc_10k,32,1627961829,24,1,success
+bc_10k,33,1757715571,190,1,success
+bc_10k,34,158804326,600,0,target not reached
+bc_10k,35,1740151796,66,1,success
+bc_10k,36,1784518187,124,1,success
+bc_10k,37,1118561824,153,1,success
+bc_10k,38,513479273,138,1,success
+bc_10k,39,2034776708,158,1,success
+bc_10k,40,1355844109,26,1,success
+bc_10k,41,1231448363,61,1,success
+bc_10k,42,1023174740,110,1,success
+bc_10k,43,1079293000,26,1,success
+bc_10k,44,1741413351,600,0,cube dropped after lift
+bc_10k,45,416998126,60,1,success
+bc_10k,46,513071387,208,1,success
+bc_10k,47,1771063218,86,1,success
+bc_10k,48,2020134935,372,1,success
+bc_10k,49,1209630132,70,1,success
+bc_10k,50,734566484,21,1,success
+bc_1k,1,1303213504,51,1,success
+bc_1k,2,648491356,134,1,success
+bc_1k,3,118207333,52,1,success
+bc_1k,4,2129740257,470,1,success
+bc_1k,5,511579848,71,1,success
+bc_1k,6,922722529,600,0,cube dropped after lift
+bc_1k,7,599927259,600,0,cube dropped after lift
+bc_1k,8,386407839,62,1,success
+bc_1k,9,390521049,73,1,success
+bc_1k,10,804619187,31,1,success
+bc_1k,11,1426898448,600,0,cube dropped after lift
+bc_1k,12,254654445,28,1,success
+bc_1k,13,1835587189,600,0,cube dropped after lift
+bc_1k,14,1099784968,102,1,success
+bc_1k,15,233585288,84,1,success
+bc_1k,16,772563120,600,0,cube dropped after lift
+bc_1k,17,550299205,600,0,cube dropped after lift
+bc_1k,18,1045734978,83,1,success
+bc_1k,19,847796235,600,0,cube dropped after lift
+bc_1k,20,2117402635,600,0,cube dropped after lift
+bc_1k,21,1245324437,21,1,success
+bc_1k,22,2044257239,162,1,success
+bc_1k,23,566464740,130,1,success
+bc_1k,24,45667066,600,0,cube dropped after lift
+bc_1k,25,1472187878,600,0,cube dropped after lift
+bc_1k,26,1046578482,28,1,success
+bc_1k,27,865691966,79,1,success
+bc_1k,28,86866247,365,1,success
+bc_1k,29,890450790,241,1,success
+bc_1k,30,531089297,45,1,success
+bc_1k,31,143448766,600,0,cube dropped after lift
+bc_1k,32,1627961829,23,1,success
+bc_1k,33,1757715571,141,1,success
+bc_1k,34,158804326,600,0,cube dropped after lift
+bc_1k,35,1740151796,600,0,cube dropped after lift
+bc_1k,36,1784518187,600,0,cube dropped after lift
+bc_1k,37,1118561824,600,0,cube dropped after lift
+bc_1k,38,513479273,600,0,cube dropped after lift
+bc_1k,39,2034776708,600,0,cube dropped after lift
+bc_1k,40,1355844109,26,1,success
+bc_1k,41,1231448363,50,1,success
+bc_1k,42,1023174740,364,1,success
+bc_1k,43,1079293000,26,1,success
+bc_1k,44,1741413351,600,0,cube dropped after lift
+bc_1k,45,416998126,234,1,success
+bc_1k,46,513071387,600,0,cube dropped after lift
+bc_1k,47,1771063218,85,1,success
+bc_1k,48,2020134935,66,1,success
+bc_1k,49,1209630132,158,1,success
+bc_1k,50,734566484,239,1,success

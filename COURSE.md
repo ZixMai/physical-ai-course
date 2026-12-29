@@ -115,3 +115,23 @@
 - 78. [Самостоятельный эксперимент](04_architecture/04_practice/guide.md#lesson-078)
 - 79. [Что делает работу проверяемой](04_architecture/04_practice/guide.md#lesson-079)
 - 80. [Ретроспектива](04_architecture/04_practice/guide.md#lesson-080)
+
+## 05 · Из каких компонентов состоят решения Physical AI
+- 81. [Распределённая система. Edge и Cloud](05_components/01_system/guide.md#lesson-081)
+- 82. [Уровни Edge и сквозное обучение](05_components/01_system/guide.md#lesson-082)
+- 83. [Облако. Как сохранить опыт и обучить политику](05_components/01_system/guide.md#lesson-083)
+- 84. [Инженерный цикл и роли](05_components/01_system/guide.md#lesson-084)
+
+## 05 · Карта компонентов Physical AI
+- 85. [Как читать карту системы](05_components/02_map/guide.md#lesson-085)
+- 86. [Облако по уровням и выбор метода обучения](05_components/02_map/guide.md#lesson-086)
+
+## 05 · Практика 3. Визуальное обучение по демонстрациям
+- 87. [От RL-эксперта к визуальной политике](05_components/03_practice/guide.md#lesson-087)
+- 88. [Установка и обзор проекта](05_components/03_practice/guide.md#lesson-088)
+- 89. [Демонстрация и структура эпизода](05_components/03_practice/guide.md#lesson-089)
+- 90. [Автоматический сбор и LeRobot v3](05_components/03_practice/guide.md#lesson-090)
+- 91. [Обучение и графики ошибок](05_components/03_practice/guide.md#lesson-091)
+- 92. [Замкнутая проверка и DAgger](05_components/03_practice/guide.md#lesson-092)
+- 93. [Что доказывают метрики визиомоторной политики](05_components/03_practice/guide.md#lesson-093)
+- 94. [Самопроверка после практики](05_components/03_practice/guide.md#lesson-094)

@@ -1,0 +1,5 @@
+raw/
+logs/local_smoke/
+*.partial
+supplied/train_10k/videos/observation.images.front/chunk-000/file-000.mp4
+supplied/train_10k/data/chunk-000/file-000.parquet

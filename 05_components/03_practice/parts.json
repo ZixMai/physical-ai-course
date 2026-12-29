@@ -1,0 +1,10 @@
+{
+  "supplied/train_10k/videos/observation.images.front/chunk-000/file-000.mp4": {
+    "n": 4,
+    "sha256": "def0ea4385f88e16a6fd985069e4f39aeb109125c20df317566f2b818c821cce"
+  },
+  "supplied/train_10k/data/chunk-000/file-000.parquet": {
+    "n": 2,
+    "sha256": "a4820e4c9b39b5a2ae047844b49a3a1c5921142c2b467b728693622bce3440c2"
+  }
+}

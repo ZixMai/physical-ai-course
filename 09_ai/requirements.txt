@@ -1,0 +1,3 @@
+aiogram==3.34.0
+pytest==9.2.0
+-r 03_code/weather_app/requirements.txt

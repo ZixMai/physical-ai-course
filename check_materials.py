@@ -58,3 +58,18 @@ for name, row in series.items():
     if len(samples) != int(row['n']) or hits != int(row['success']):
         raise ValueError(f'Ошибка в сводке {name}')
 print(f'Проверено серий: {len(series)}, эпизодов: {len(episodes)}')
+
+# Сопоставляем лучшую эпоху и оценку каждой модальности на тех же стартах.
+four = root / '06_testing/05_practice'
+for mode, expected in (("image",44),("both",48),("proprio",1),("identity",46)):
+    curve = read_csv(four/"results"/(mode+".csv"))
+    values = read_csv(four/"results"/(mode+"_rollouts.csv"))
+    assert [int(r["epoch"]) for r in curve] == list(range(1,101))
+    assert [int(r["seed"]) for r in values] == list(range(999,1049))
+    assert sum(int(r["success"]) for r in values) == expected
+    assert (four/"results"/(mode+".pt")).stat().st_size
+    print(mode, expected, 'из 50, лучшая эпоха', min(curve,key=lambda r:float(r['val_mse']))['epoch'])
+for split,n,frames in (("train_1k",1000,44699),("eval",200,9079)):
+    info = json.loads((four/"dataset"/split/"meta/info.json").read_text())
+    assert info["total_episodes"] == n and info["total_frames"] == frames
+    assert info["features"]["observation.proprio"]["shape"] == [16]

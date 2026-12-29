@@ -34,6 +34,13 @@
 | 03. Введение в Physical AI | [Определение и архитектура](03_intro/01_definition/theory.md) · [Нейросети и масштаб](03_intro/02_foundations/theory.md) · [Применение](03_intro/03_applications/theory.md) · [Обучение](03_intro/04_learning/theory.md) · [Практика 1](03_intro/05_practice/theory.md) |
 | 04. Архитектура решений | [Классический пайплайн](04_architecture/01_classical/theory.md) · [Системная оценка](04_architecture/02_evaluation/theory.md) · [Пайплайн Physical AI](04_architecture/03_pipeline/theory.md) · [Практика 2](04_architecture/04_practice/theory.md) |
 | 05. Компоненты Physical AI | [Edge и Cloud](05_components/01_system/guide.md) · [Карта](05_components/02_map/guide.md) · [Визуальная политика](05_components/03_practice/guide.md) · [Эксперименты](05_components/03_practice/README.md) |
+| 06. Проблемы, тестирование и масштабирование | [Тестирование](06_testing/01_testing/guide.md) · [ML и данные](06_testing/02_ml/guide.md) · [Инженерные ограничения](06_testing/03_engineering/guide.md) · [Команды и экономика](06_testing/04_system/guide.md) · [Практика 4](06_testing/05_practice/README.md) |
+| 07. Итоговый проект | [Обучение эксперта, демонстрации, BC, устойчивость и самопроверка](07_final/01_project/guide.md) |
+| 08. Отправка на ревью | [Самостоятельная памятка](08_review/01_checklist/guide.md) по доступному уроку самопроверки. Обе страницы отправки были закрыты |
+| 09. Использование ИИ в разработке | [Введение](09_ai/01_intro/guide.md) · [Учёба](09_ai/02_learning/guide.md) · [Разработка](09_ai/03_code/guide.md) · [Заключение](09_ai/04_feedback/guide.md) · [Запуск примеров](09_ai/README.md) |
+| 10. Вебинары | [Организационная страница и упражнение](10_webinars/01_orientation/guide.md) |
+
+В открытой версии есть методика итогового проекта. Сам комплект для ревью хранится отдельно. Организационный урок вебинаров описан в пределах доступного текста, без содержания внешних видеозаписей.
 
 Теория изложена своими словами. Чтобы восстановить решение самостоятельно, сначала откройте условие, сформулируйте наблюдаемый критерий успеха и предскажите результат. Затем сравните с разбором и проверьте кодом.
 

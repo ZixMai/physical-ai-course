@@ -135,3 +135,65 @@
 - 92. [Замкнутая проверка и DAgger](05_components/03_practice/guide.md#lesson-092)
 - 93. [Что доказывают метрики визиомоторной политики](05_components/03_practice/guide.md#lesson-093)
 - 94. [Самопроверка после практики](05_components/03_practice/guide.md#lesson-094)
+
+## 06 · Тестирование Physical AI
+- 95. [Как проверить поведение системы](06_testing/01_testing/guide.md#lesson-095)
+- 96. [Дебаг, контрольные точки и качество сигналов](06_testing/01_testing/guide.md#lesson-096)
+- 97. [От лабораторного прототипа к серии](06_testing/01_testing/guide.md#lesson-097)
+
+## 06 · Ограничения ML в физическом мире
+- 98. [Когда хорошего распознавания недостаточно](06_testing/02_ml/guide.md#lesson-098)
+- 99. [Откуда брать данные и что переносится](06_testing/02_ml/guide.md#lesson-099)
+
+## 06 · Инженерные ограничения системы
+- 100. [Вычисления, память и задержки](06_testing/03_engineering/guide.md#lesson-100)
+- 101. [Ограничения механики и перенос между роботами](06_testing/03_engineering/guide.md#lesson-101)
+
+## 06 · Системные последствия
+- 102. [Как договориться о границах между командами](06_testing/04_system/guide.md#lesson-102)
+- 103. [Экономика и масштабирование](06_testing/04_system/guide.md#lesson-103)
+
+## 06 · Практика 4. Камера и проприоцепция
+- 104. [Зачем роботу новые сенсоры](06_testing/05_practice/guide.md#lesson-104)
+- 105. [Текущая конфигурация наблюдений и baseline](06_testing/05_practice/guide.md#lesson-105)
+- 106. [Добавление проприоцепции в среду](06_testing/05_practice/guide.md#lesson-106)
+- 107. [Адаптация сбора данных и сбор датасета](06_testing/05_practice/guide.md#lesson-107)
+- 108. [Обучение модели на расширенных наблюдениях](06_testing/05_practice/guide.md#lesson-108)
+- 109. [Rollout-оценка и сравнение с baseline](06_testing/05_practice/guide.md#lesson-109)
+- 110. [Ablation-эксперимент и итоги практики](06_testing/05_practice/guide.md#lesson-110)
+- 111. [Обратная связь и воспроизводимость](06_testing/05_practice/guide.md#lesson-111)
+
+## 07 · Итоговый проект. От эксперта к политике по камере
+- 112. [Старт проекта](07_final/01_project/guide.md#lesson-112)
+- 113. [RL-эксперт и демонстрации](07_final/01_project/guide.md#lesson-113)
+- 114. [Постановка эксперимента](07_final/01_project/guide.md#lesson-114)
+- 115. [Сцены MuJoCo, устойчивость и аугментация](07_final/01_project/guide.md#lesson-115)
+- 116. [Самопроверка, сдача и ревью](07_final/01_project/guide.md#lesson-116)
+
+## 08 · Отправка на ревью. Самостоятельная памятка
+- 117. [Сдача итогового проекта](08_review/01_checklist/guide.md#lesson-117)
+- 118. [Обратная связь](08_review/01_checklist/guide.md#lesson-118)
+
+## 09 · Дополнительный спринт. Введение в искусственный интеллект
+- 119. [Эволюция ИИ](09_ai/01_intro/guide.md#lesson-119)
+- 120. [Как работают нейросети](09_ai/01_intro/guide.md#lesson-120)
+- 121. [Безопасность и этика](09_ai/01_intro/guide.md#lesson-121)
+- 122. [Выбор инструментов](09_ai/01_intro/guide.md#lesson-122)
+- 123. [Основы промт-инжиниринга](09_ai/01_intro/guide.md#lesson-123)
+
+## 09 · ИИ для обучения и исследований
+- 124. [Поиск информации и объяснение теории](09_ai/02_learning/guide.md#lesson-124)
+- 125. [Генерация учебных задач для практики](09_ai/02_learning/guide.md#lesson-125)
+- 126. [Планирование работы по проекту](09_ai/02_learning/guide.md#lesson-126)
+
+## 09 · Базовые кейсы в разработке
+- 127. [Генерация фрагментов кода](09_ai/03_code/guide.md#lesson-127)
+- 128. [Отладка кода](09_ai/03_code/guide.md#lesson-128)
+- 129. [Документирование](09_ai/03_code/guide.md#lesson-129)
+- 130. [Генерация тестовых данных и автотестов](09_ai/03_code/guide.md#lesson-130)
+
+## 09 · Заключение дополнительного спринта
+- 131. [Обратная связь и проверка навыка](09_ai/04_feedback/guide.md#lesson-131)
+
+## 10 · Вебинары с экспертами из Яндекса
+- 132. [Как подготовиться к разбору итогового проекта](10_webinars/01_orientation/guide.md#lesson-132)

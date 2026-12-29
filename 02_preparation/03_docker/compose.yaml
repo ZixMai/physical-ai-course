@@ -1,0 +1,41 @@
+name: physical-ai-taski
+x-postgres: &db_env
+  POSTGRES_DB: taski
+  POSTGRES_USER: taski
+  POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?run via taski.sh}
+services:
+  db:
+    image: postgres:16-alpine
+    environment: *db_env
+    volumes:
+      - database:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U taski -d taski"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  backend:
+    build:
+      context: .
+      dockerfile: backend.Dockerfile
+    environment:
+      <<: *db_env
+      DJANGO_SECRET: ${DJANGO_SECRET:?run via taski.sh}
+    volumes:
+      - static:/staticfiles
+    depends_on:
+      db:
+        condition: service_healthy
+  gateway:
+    build:
+      context: .
+      dockerfile: frontend.Dockerfile
+    ports:
+      - "127.0.0.1:18090:80"
+    volumes:
+      - static:/staticfiles:ro
+    depends_on:
+      - backend
+volumes:
+  static:
+  database:

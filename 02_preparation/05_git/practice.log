@@ -1,0 +1,26 @@
+Временная площадка: TEMP
+A  .gitignore
+AM new.py
+diff --git a/.gitignore b/.gitignore
+new file mode 100644
+index 0000000..f7275bb
+--- /dev/null
++++ b/.gitignore
+@@ -0,0 +1 @@
++venv/
+diff --git a/new.py b/new.py
+new file mode 100644
+index 0000000..b917a72
+--- /dev/null
++++ b/new.py
+@@ -0,0 +1 @@
++print(1)
+diff --git a/new.py b/new.py
+index b917a72..d0e0fd6 100644
+--- a/new.py
++++ b/new.py
+@@ -1 +1 @@
+-print(1)
++print(2)
+print(1)
+venv/

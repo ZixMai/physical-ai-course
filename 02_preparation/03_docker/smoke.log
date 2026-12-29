@@ -1,0 +1,4 @@
+200 text/html /
+200 application/json /api/tasks/
+200 text/html; charset=utf-8 /admin/login/
+200 text/css /static/admin/css/base.css

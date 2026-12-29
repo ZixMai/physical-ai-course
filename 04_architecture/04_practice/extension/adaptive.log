@@ -1,0 +1,70 @@
+PROJECT/03_intro/05_practice/.venv/lib/python3.12/site-packages/jax/_src/interpreters/xla.py:119: RuntimeWarning: overflow encountered in cast
+  return np.asarray(x, dtypes.canonicalize_dtype(x.dtype))
+seed 100 box [ 0.770192   -0.15496492  0.03      ] target [ 0.88101834 -0.00178571  0.28728843]
+0 hand [0. 0. 0.] box [ 0.77  -0.155  0.03 ] gap 0.786 jaw 0.08 ctrl 0.04
+10 hand [ 0.71  -0.011  0.311] box [ 0.77  -0.155  0.03 ] gap 0.321 jaw 0.08 ctrl 0.04
+20 hand [ 0.746 -0.051  0.256] box [ 0.77  -0.155  0.03 ] gap 0.25 jaw 0.08 ctrl 0.04
+30 hand [ 0.769 -0.094  0.206] box [ 0.77  -0.155  0.03 ] gap 0.187 jaw 0.08 ctrl 0.04
+40 hand [ 0.777 -0.146  0.157] box [ 0.77  -0.155  0.03 ] gap 0.128 jaw 0.08 ctrl 0.04
+50 hand [ 0.772 -0.161  0.127] box [ 0.77  -0.155  0.03 ] gap 0.097 jaw 0.08 ctrl 0.04
+60 hand [ 0.77  -0.153  0.036] box [ 0.77  -0.155  0.03 ] gap 0.006 jaw 0.08 ctrl 0.04
+70 hand [ 0.769 -0.155  0.028] box [ 0.773 -0.155  0.035] gap 0.008 jaw 0.0394 ctrl 0.0
+80 hand [ 0.769 -0.155  0.03 ] box [ 0.772 -0.154  0.036] gap 0.007 jaw 0.0399 ctrl 0.0
+90 hand [ 0.764 -0.153  0.081] box [ 0.768 -0.153  0.089] gap 0.009 jaw 0.0399 ctrl 0.0
+100 hand [ 0.777 -0.156  0.164] box [ 0.781 -0.156  0.17 ] gap 0.007 jaw 0.0399 ctrl 0.0
+110 hand [ 0.8   -0.133  0.174] box [ 0.804 -0.131  0.181] gap 0.008 jaw 0.0399 ctrl 0.0
+120 hand [ 0.848 -0.071  0.231] box [ 0.852 -0.069  0.239] gap 0.009 jaw 0.0399 ctrl 0.0
+130 hand [ 0.876 -0.01   0.279] box [ 0.879 -0.009  0.286] gap 0.007 jaw 0.0399 ctrl 0.0
+140 hand [0.881 0.003 0.288] box [0.883 0.003 0.294] gap 0.006 jaw 0.0399 ctrl 0.0
+150 hand [ 0.881 -0.003  0.285] box [ 0.883 -0.003  0.291] gap 0.006 jaw 0.0399 ctrl 0.0
+{'seed': 100, 'steps': 150, 'reward': 756.982, 'success': 1, 'grasp': 1, 'distance_m': 0.004186, 'peak_z': 0.294871, 'min_gap': 0.005826, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 101, 'steps': 150, 'reward': 713.272, 'success': 1, 'grasp': 1, 'distance_m': 0.003632, 'peak_z': 0.438846, 'min_gap': 0.004306, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 102, 'steps': 150, 'reward': 699.167, 'success': 1, 'grasp': 1, 'distance_m': 0.007441, 'peak_z': 0.375999, 'min_gap': 0.004896, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 103, 'steps': 150, 'reward': 786.847, 'success': 1, 'grasp': 1, 'distance_m': 0.004803, 'peak_z': 0.319243, 'min_gap': 0.004565, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 104, 'steps': 150, 'reward': 663.891, 'success': 1, 'grasp': 1, 'distance_m': 0.007831, 'peak_z': 0.407938, 'min_gap': 0.005133, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 105, 'steps': 150, 'reward': 666.713, 'success': 1, 'grasp': 1, 'distance_m': 0.002802, 'peak_z': 0.338618, 'min_gap': 0.004184, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 106, 'steps': 150, 'reward': 788.531, 'success': 1, 'grasp': 1, 'distance_m': 0.005423, 'peak_z': 0.292616, 'min_gap': 0.004637, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 107, 'steps': 150, 'reward': 745.383, 'success': 1, 'grasp': 1, 'distance_m': 0.006417, 'peak_z': 0.312479, 'min_gap': 0.004839, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 108, 'steps': 150, 'reward': 781.531, 'success': 1, 'grasp': 1, 'distance_m': 0.003869, 'peak_z': 0.35995, 'min_gap': 0.006223, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 109, 'steps': 150, 'reward': 831.776, 'success': 1, 'grasp': 1, 'distance_m': 0.001682, 'peak_z': 0.272548, 'min_gap': 0.002015, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 110, 'steps': 150, 'reward': 749.015, 'success': 1, 'grasp': 1, 'distance_m': 0.004977, 'peak_z': 0.249447, 'min_gap': 0.004466, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 111, 'steps': 150, 'reward': 756.982, 'success': 1, 'grasp': 1, 'distance_m': 0.005401, 'peak_z': 0.351311, 'min_gap': 0.004578, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 112, 'steps': 150, 'reward': 585.529, 'success': 1, 'grasp': 1, 'distance_m': 0.013302, 'peak_z': 0.382463, 'min_gap': 0.006, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 113, 'steps': 150, 'reward': 881.257, 'success': 1, 'grasp': 1, 'distance_m': 0.004552, 'peak_z': 0.258265, 'min_gap': 0.005522, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 114, 'steps': 150, 'reward': 713.61, 'success': 1, 'grasp': 1, 'distance_m': 0.006268, 'peak_z': 0.439621, 'min_gap': 0.004625, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 115, 'steps': 150, 'reward': 832.98, 'success': 1, 'grasp': 1, 'distance_m': 0.002134, 'peak_z': 0.313678, 'min_gap': 0.002626, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 116, 'steps': 150, 'reward': 758.015, 'success': 1, 'grasp': 1, 'distance_m': 0.003968, 'peak_z': 0.343834, 'min_gap': 0.005228, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 117, 'steps': 150, 'reward': 721.532, 'success': 1, 'grasp': 1, 'distance_m': 0.004828, 'peak_z': 0.432893, 'min_gap': 0.005436, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 118, 'steps': 150, 'reward': 704.002, 'success': 1, 'grasp': 1, 'distance_m': 0.006598, 'peak_z': 0.298164, 'min_gap': 0.005536, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 119, 'steps': 150, 'reward': 718.61, 'success': 1, 'grasp': 1, 'distance_m': 0.006541, 'peak_z': 0.418121, 'min_gap': 0.00493, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 120, 'steps': 150, 'reward': 689.38, 'success': 1, 'grasp': 1, 'distance_m': 0.001842, 'peak_z': 0.238713, 'min_gap': 0.002256, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 121, 'steps': 150, 'reward': 691.437, 'success': 1, 'grasp': 1, 'distance_m': 0.004775, 'peak_z': 0.419126, 'min_gap': 0.004672, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 122, 'steps': 150, 'reward': 837.267, 'success': 1, 'grasp': 1, 'distance_m': 0.004713, 'peak_z': 0.284611, 'min_gap': 0.004532, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 123, 'steps': 150, 'reward': 739.888, 'success': 1, 'grasp': 1, 'distance_m': 0.004075, 'peak_z': 0.256876, 'min_gap': 0.004227, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 124, 'steps': 150, 'reward': 763.161, 'success': 1, 'grasp': 1, 'distance_m': 0.005221, 'peak_z': 0.381618, 'min_gap': 0.004569, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 125, 'steps': 150, 'reward': 882.271, 'success': 1, 'grasp': 1, 'distance_m': 0.002998, 'peak_z': 0.254626, 'min_gap': 0.003369, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 126, 'steps': 150, 'reward': 720.713, 'success': 1, 'grasp': 1, 'distance_m': 0.006694, 'peak_z': 0.361033, 'min_gap': 0.006043, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 127, 'steps': 150, 'reward': 630.287, 'success': 1, 'grasp': 1, 'distance_m': 0.006323, 'peak_z': 0.397448, 'min_gap': 0.00548, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 128, 'steps': 150, 'reward': 809.926, 'success': 1, 'grasp': 1, 'distance_m': 0.00451, 'peak_z': 0.245355, 'min_gap': 0.004536, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 129, 'steps': 150, 'reward': 706.574, 'success': 1, 'grasp': 1, 'distance_m': 0.004724, 'peak_z': 0.393808, 'min_gap': 0.004125, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 130, 'steps': 150, 'reward': 654.991, 'success': 1, 'grasp': 1, 'distance_m': 0.006531, 'peak_z': 0.406028, 'min_gap': 0.006344, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 131, 'steps': 150, 'reward': 734.885, 'success': 1, 'grasp': 1, 'distance_m': 0.003345, 'peak_z': 0.369539, 'min_gap': 0.003215, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 132, 'steps': 150, 'reward': 712.754, 'success': 1, 'grasp': 1, 'distance_m': 0.00578, 'peak_z': 0.371843, 'min_gap': 0.005372, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 133, 'steps': 150, 'reward': 763.533, 'success': 1, 'grasp': 1, 'distance_m': 0.00269, 'peak_z': 0.317532, 'min_gap': 0.003178, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 134, 'steps': 150, 'reward': 630.973, 'success': 1, 'grasp': 1, 'distance_m': 0.0033, 'peak_z': 0.421255, 'min_gap': 0.002456, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 135, 'steps': 150, 'reward': 906.133, 'success': 1, 'grasp': 1, 'distance_m': 0.002774, 'peak_z': 0.251545, 'min_gap': 0.003718, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 136, 'steps': 150, 'reward': 785.39, 'success': 1, 'grasp': 1, 'distance_m': 0.006294, 'peak_z': 0.37308, 'min_gap': 0.004767, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 137, 'steps': 150, 'reward': 734.898, 'success': 1, 'grasp': 1, 'distance_m': 0.005879, 'peak_z': 0.324696, 'min_gap': 0.005123, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 138, 'steps': 150, 'reward': 762.798, 'success': 1, 'grasp': 1, 'distance_m': 0.003881, 'peak_z': 0.348763, 'min_gap': 0.005629, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 139, 'steps': 150, 'reward': 733.014, 'success': 1, 'grasp': 1, 'distance_m': 0.003445, 'peak_z': 0.327852, 'min_gap': 0.004574, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 140, 'steps': 150, 'reward': 691.915, 'success': 1, 'grasp': 1, 'distance_m': 0.00625, 'peak_z': 0.400704, 'min_gap': 0.0056, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 141, 'steps': 150, 'reward': 689.558, 'success': 1, 'grasp': 1, 'distance_m': 0.003476, 'peak_z': 0.401615, 'min_gap': 0.004569, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 142, 'steps': 150, 'reward': 680.081, 'success': 1, 'grasp': 1, 'distance_m': 0.001639, 'peak_z': 0.336231, 'min_gap': 0.002389, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 143, 'steps': 150, 'reward': 760.543, 'success': 1, 'grasp': 1, 'distance_m': 0.00266, 'peak_z': 0.387454, 'min_gap': 0.00328, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 144, 'steps': 150, 'reward': 717.588, 'success': 1, 'grasp': 1, 'distance_m': 0.003931, 'peak_z': 0.28519, 'min_gap': 0.004467, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 145, 'steps': 150, 'reward': 288.82, 'success': 0, 'grasp': 0, 'distance_m': 0.32092, 'peak_z': 0.03629, 'min_gap': 0.019021, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': 0.0}
+{'seed': 146, 'steps': 150, 'reward': 729.416, 'success': 1, 'grasp': 1, 'distance_m': 0.007319, 'peak_z': 0.357747, 'min_gap': 0.004841, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 147, 'steps': 150, 'reward': 685.92, 'success': 1, 'grasp': 1, 'distance_m': 0.005993, 'peak_z': 0.262879, 'min_gap': 0.004758, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 148, 'steps': 150, 'reward': 736.885, 'success': 1, 'grasp': 1, 'distance_m': 0.003152, 'peak_z': 0.426393, 'min_gap': 0.003883, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+{'seed': 149, 'steps': 150, 'reward': 676.959, 'success': 1, 'grasp': 1, 'distance_m': 0.006568, 'peak_z': 0.391184, 'min_gap': 0.005129, 'reached': 1, 'lift_8cm': 1, 'closed': 1, 'final_width': 0.039904}
+adaptive_dev 50 {'steps': 150.0, 'reward': 728.07166, 'success': 0.98, 'grasp': 0.98, 'distance_m': 0.01117, 'peak_z': 0.33864, 'min_gap': 0.00483, 'reached': 0.98, 'lift_8cm': 0.98, 'closed': 1.0, 'final_width': 0.03911}

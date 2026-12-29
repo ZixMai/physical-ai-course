@@ -1,0 +1,229 @@
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets:
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+PROJECT/03_intro/05_practice/.venv/lib/python3.12/site-packages/jax/_src/interpreters/xla.py:119: RuntimeWarning: overflow encountered in cast
+  return np.asarray(x, dtypes.canonicalize_dtype(x.dtype))
+HOME/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/subprocess.py:1885: RuntimeWarning: os.fork() was called. os.fork() is incompatible with multithreaded code, and JAX is multithreaded, so this will likely lead to a deadlock.
+  self.pid = _fork_exec(
+baseline_full {'seed': 42, 'steps': 150, 'reward': 458.64037108421326, 'grasp': 0, 'success': 0, 'distance_m': 0.2643305756659007, 'max_z_m': np.float32(0.03353289), 'arm_travel_rad': np.float32(3.4421623), 'displacement_m': np.float32(0.13319892)}
+baseline_full {'seed': 43, 'steps': 150, 'reward': 453.8121981024742, 'grasp': 0, 'success': 0, 'distance_m': 0.4672852243854674, 'max_z_m': np.float32(0.036196794), 'arm_travel_rad': np.float32(5.0512404), 'displacement_m': np.float32(0.22275327)}
+baseline_full {'seed': 44, 'steps': 150, 'reward': 474.94115340709686, 'grasp': 0, 'success': 0, 'distance_m': 0.45048906237568487, 'max_z_m': np.float32(0.030086597), 'arm_travel_rad': np.float32(2.0630054), 'displacement_m': np.float32(0.03755238)}
+baseline_full {'seed': 45, 'steps': 150, 'reward': 469.6880866289139, 'grasp': 0, 'success': 0, 'distance_m': 0.38173610452309087, 'max_z_m': np.float32(0.030091848), 'arm_travel_rad': np.float32(2.3883362), 'displacement_m': np.float32(0.02053128)}
+baseline_full {'seed': 46, 'steps': 150, 'reward': 476.36042153835297, 'grasp': 0, 'success': 0, 'distance_m': 0.40476732627686207, 'max_z_m': np.float32(0.030294888), 'arm_travel_rad': np.float32(2.1622777), 'displacement_m': np.float32(0.016504446)}
+baseline_full {'seed': 47, 'steps': 150, 'reward': 300.22357004880905, 'grasp': 0, 'success': 0, 'distance_m': 0.35742962852066307, 'max_z_m': np.float32(0.039304662), 'arm_travel_rad': np.float32(4.6305833), 'displacement_m': np.float32(0.10082725)}
+baseline_full {'seed': 48, 'steps': 150, 'reward': 398.1255229115486, 'grasp': 0, 'success': 0, 'distance_m': 0.3825309334596441, 'max_z_m': np.float32(0.03911081), 'arm_travel_rad': np.float32(5.2422376), 'displacement_m': np.float32(0.08863751)}
+baseline_full {'seed': 49, 'steps': 150, 'reward': 469.1032683253288, 'grasp': 0, 'success': 0, 'distance_m': 0.436982488660009, 'max_z_m': np.float32(0.030066641), 'arm_travel_rad': np.float32(2.1843853), 'displacement_m': np.float32(0.012575068)}
+baseline_full {'seed': 50, 'steps': 150, 'reward': 482.3565742969513, 'grasp': 0, 'success': 0, 'distance_m': 0.3872414044670889, 'max_z_m': np.float32(0.030192265), 'arm_travel_rad': np.float32(2.0154846), 'displacement_m': np.float32(0.02506048)}
+baseline_full {'seed': 51, 'steps': 150, 'reward': 440.03167963027954, 'grasp': 0, 'success': 0, 'distance_m': 0.38355629945451847, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(2.1615303), 'displacement_m': np.float32(6.120466e-05)}
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets:
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+num_envs_32 {'seed': 42, 'steps': 150, 'reward': 422.7600502371788, 'grasp': 0, 'success': 0, 'distance_m': 0.22832793295908224, 'max_z_m': np.float32(0.030578902), 'arm_travel_rad': np.float32(4.0317), 'displacement_m': np.float32(0.004838443)}
+num_envs_32 {'seed': 43, 'steps': 150, 'reward': 230.9895914196968, 'grasp': 0, 'success': 0, 'distance_m': 0.4351692070989355, 'max_z_m': np.float32(0.041198462), 'arm_travel_rad': np.float32(4.9148397), 'displacement_m': np.float32(0.12013589)}
+num_envs_32 {'seed': 44, 'steps': 150, 'reward': 238.20325469970703, 'grasp': 0, 'success': 0, 'distance_m': 0.4919654244935214, 'max_z_m': np.float32(0.03736391), 'arm_travel_rad': np.float32(5.181567), 'displacement_m': np.float32(0.08494732)}
+num_envs_32 {'seed': 45, 'steps': 150, 'reward': 361.54204136133194, 'grasp': 0, 'success': 0, 'distance_m': 0.37331723900119584, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(3.9764838), 'displacement_m': np.float32(6.120466e-05)}
+num_envs_32 {'seed': 46, 'steps': 150, 'reward': 315.34105801582336, 'grasp': 0, 'success': 0, 'distance_m': 0.39687118836671986, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(3.7597206), 'displacement_m': np.float32(6.120466e-05)}
+num_envs_32 {'seed': 47, 'steps': 150, 'reward': 435.4975608587265, 'grasp': 0, 'success': 0, 'distance_m': 0.2988451163448017, 'max_z_m': np.float32(0.03045822), 'arm_travel_rad': np.float32(3.935056), 'displacement_m': np.float32(0.01725113)}
+num_envs_32 {'seed': 48, 'steps': 150, 'reward': 414.14987313747406, 'grasp': 0, 'success': 0, 'distance_m': 0.3632558856083246, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(3.8582115), 'displacement_m': np.float32(6.120466e-05)}
+num_envs_32 {'seed': 49, 'steps': 150, 'reward': 371.61013519763947, 'grasp': 0, 'success': 0, 'distance_m': 0.43128575283960335, 'max_z_m': np.float32(0.030477555), 'arm_travel_rad': np.float32(4.0472293), 'displacement_m': np.float32(0.009015392)}
+num_envs_32 {'seed': 50, 'steps': 150, 'reward': 429.74467754364014, 'grasp': 0, 'success': 0, 'distance_m': 0.3881572082619977, 'max_z_m': np.float32(0.030831344), 'arm_travel_rad': np.float32(4.1369333), 'displacement_m': np.float32(0.0045526307)}
+num_envs_32 {'seed': 51, 'steps': 150, 'reward': 363.64019733667374, 'grasp': 0, 'success': 0, 'distance_m': 0.3689879587934753, 'max_z_m': np.float32(0.032236703), 'arm_travel_rad': np.float32(3.9482608), 'displacement_m': np.float32(0.039346237)}
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets:
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+box_target_strong {'seed': 42, 'steps': 150, 'reward': 261.01906329393387, 'grasp': 0, 'success': 0, 'distance_m': 0.22826175029784718, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(4.4254465), 'displacement_m': np.float32(6.120093e-05)}
+box_target_strong {'seed': 43, 'steps': 150, 'reward': 229.83897632360458, 'grasp': 0, 'success': 0, 'distance_m': 0.38690857414291263, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(3.2877667), 'displacement_m': np.float32(6.120093e-05)}
+box_target_strong {'seed': 44, 'steps': 150, 'reward': 423.9419873356819, 'grasp': 0, 'success': 0, 'distance_m': 0.4395989067330418, 'max_z_m': np.float32(0.03227542), 'arm_travel_rad': np.float32(4.611388), 'displacement_m': np.float32(0.03071215)}
+box_target_strong {'seed': 45, 'steps': 150, 'reward': 399.21915578842163, 'grasp': 0, 'success': 0, 'distance_m': 0.41403204162473295, 'max_z_m': np.float32(0.031465527), 'arm_travel_rad': np.float32(3.6096797), 'displacement_m': np.float32(0.048732407)}
+box_target_strong {'seed': 46, 'steps': 150, 'reward': 136.0456367135048, 'grasp': 0, 'success': 0, 'distance_m': 0.3968711896510375, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(3.300086), 'displacement_m': np.float32(6.120652e-05)}
+box_target_strong {'seed': 47, 'steps': 150, 'reward': 327.50723230838776, 'grasp': 0, 'success': 0, 'distance_m': 0.2983378178838286, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(3.240556), 'displacement_m': np.float32(6.120093e-05)}
+box_target_strong {'seed': 48, 'steps': 150, 'reward': 185.744209587574, 'grasp': 0, 'success': 0, 'distance_m': 0.3632558840959579, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(3.4597492), 'displacement_m': np.float32(6.1202794e-05)}
+box_target_strong {'seed': 49, 'steps': 150, 'reward': 361.6584320664406, 'grasp': 0, 'success': 0, 'distance_m': 0.4628283606790456, 'max_z_m': np.float32(0.032572936), 'arm_travel_rad': np.float32(3.8503113), 'displacement_m': np.float32(0.05070573)}
+box_target_strong {'seed': 50, 'steps': 150, 'reward': 348.9900545477867, 'grasp': 0, 'success': 0, 'distance_m': 0.3886722174461921, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(3.4771934), 'displacement_m': np.float32(6.119907e-05)}
+box_target_strong {'seed': 51, 'steps': 150, 'reward': 306.55455696582794, 'grasp': 0, 'success': 0, 'distance_m': 0.38408804083517756, 'max_z_m': np.float32(0.030238701), 'arm_travel_rad': np.float32(3.2773023), 'displacement_m': np.float32(0.00087972387)}
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets:
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+qpos_strong {'seed': 42, 'steps': 150, 'reward': 106.92317312955856, 'grasp': 0, 'success': 0, 'distance_m': 0.22826175213730437, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(2.1652112), 'displacement_m': np.float32(6.1202794e-05)}
+qpos_strong {'seed': 43, 'steps': 150, 'reward': 105.91939413547516, 'grasp': 0, 'success': 0, 'distance_m': 0.38690857596497646, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(1.540889), 'displacement_m': np.float32(6.1202794e-05)}
+qpos_strong {'seed': 44, 'steps': 150, 'reward': 110.91862541437149, 'grasp': 0, 'success': 0, 'distance_m': 0.4247429926436424, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(1.6270397), 'displacement_m': np.float32(6.120093e-05)}
+qpos_strong {'seed': 45, 'steps': 150, 'reward': 109.78406298160553, 'grasp': 0, 'success': 0, 'distance_m': 0.37331723683957657, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(1.5985649), 'displacement_m': np.float32(6.120093e-05)}
+qpos_strong {'seed': 46, 'steps': 150, 'reward': 101.20654892921448, 'grasp': 0, 'success': 0, 'distance_m': 0.3968711896510375, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(1.5128387), 'displacement_m': np.float32(6.120652e-05)}
+qpos_strong {'seed': 47, 'steps': 150, 'reward': 108.26577258110046, 'grasp': 0, 'success': 0, 'distance_m': 0.2983378162952615, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(1.560624), 'displacement_m': np.float32(6.119907e-05)}
+qpos_strong {'seed': 48, 'steps': 150, 'reward': 104.91165924072266, 'grasp': 0, 'success': 0, 'distance_m': 0.36325587955885746, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(1.112772), 'displacement_m': np.float32(6.119721e-05)}
+qpos_strong {'seed': 49, 'steps': 150, 'reward': 108.7420403957367, 'grasp': 0, 'success': 0, 'distance_m': 0.4356445906721535, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(1.5191121), 'displacement_m': np.float32(6.120093e-05)}
+qpos_strong {'seed': 50, 'steps': 150, 'reward': 113.73407709598541, 'grasp': 0, 'success': 0, 'distance_m': 0.3886722174461921, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(1.6400223), 'displacement_m': np.float32(6.119907e-05)}
+qpos_strong {'seed': 51, 'steps': 150, 'reward': 100.77448064088821, 'grasp': 0, 'success': 0, 'distance_m': 0.3835562980013796, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(1.6362982), 'displacement_m': np.float32(6.1202794e-05)}
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets:
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+floor_strong {'seed': 42, 'steps': 150, 'reward': 470.5532549023628, 'grasp': 0, 'success': 0, 'distance_m': 0.23574396998197514, 'max_z_m': np.float32(0.032290734), 'arm_travel_rad': np.float32(4.630877), 'displacement_m': np.float32(0.03499629)}
+floor_strong {'seed': 43, 'steps': 150, 'reward': 453.77474838495255, 'grasp': 0, 'success': 0, 'distance_m': 0.3890476200854967, 'max_z_m': np.float32(0.030403785), 'arm_travel_rad': np.float32(3.4965281), 'displacement_m': np.float32(0.0104650995)}
+floor_strong {'seed': 44, 'steps': 150, 'reward': 479.41897225379944, 'grasp': 0, 'success': 0, 'distance_m': 0.5228108242899021, 'max_z_m': np.float32(0.03472581), 'arm_travel_rad': np.float32(4.7247214), 'displacement_m': np.float32(0.12962875)}
+floor_strong {'seed': 45, 'steps': 150, 'reward': 475.1872344613075, 'grasp': 0, 'success': 0, 'distance_m': 0.37341358943109626, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(3.5866163), 'displacement_m': np.float32(0.00018921884)}
+floor_strong {'seed': 46, 'steps': 150, 'reward': 482.6527878642082, 'grasp': 0, 'success': 0, 'distance_m': 0.42054300400935474, 'max_z_m': np.float32(0.030700961), 'arm_travel_rad': np.float32(3.6222582), 'displacement_m': np.float32(0.05306988)}
+floor_strong {'seed': 47, 'steps': 150, 'reward': 457.42457842826843, 'grasp': 0, 'success': 0, 'distance_m': 0.3081712342277915, 'max_z_m': np.float32(0.03043381), 'arm_travel_rad': np.float32(3.7210798), 'displacement_m': np.float32(0.018491987)}
+floor_strong {'seed': 48, 'steps': 150, 'reward': 474.6309735774994, 'grasp': 0, 'success': 0, 'distance_m': 0.4137934589618024, 'max_z_m': np.float32(0.033208974), 'arm_travel_rad': np.float32(4.8430414), 'displacement_m': np.float32(0.091415845)}
+floor_strong {'seed': 49, 'steps': 150, 'reward': 467.3013392686844, 'grasp': 0, 'success': 0, 'distance_m': 0.43568434663265215, 'max_z_m': np.float32(0.03), 'arm_travel_rad': np.float32(3.6105886), 'displacement_m': np.float32(0.00044518636)}
+floor_strong {'seed': 50, 'steps': 150, 'reward': 473.4573230743408, 'grasp': 0, 'success': 0, 'distance_m': 0.39433813576664134, 'max_z_m': np.float32(0.031074127), 'arm_travel_rad': np.float32(3.8519294), 'displacement_m': np.float32(0.040635593)}
+floor_strong {'seed': 51, 'steps': 150, 'reward': 448.15147465467453, 'grasp': 0, 'success': 0, 'distance_m': 0.3890586485602601, 'max_z_m': np.float32(0.030260386), 'arm_travel_rad': np.float32(3.238368), 'displacement_m': np.float32(0.008975301)}

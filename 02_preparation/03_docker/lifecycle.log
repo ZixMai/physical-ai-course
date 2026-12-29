@@ -1,0 +1,68 @@
+
+Hello from Docker!
+This message shows that your installation appears to be working correctly.
+
+To generate this message, Docker took the following steps:
+ 1. The Docker client contacted the Docker daemon.
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.
+    (arm64v8)
+ 3. The Docker daemon created a new container from that image which runs the
+    executable that produces the output you are currently reading.
+ 4. The Docker daemon streamed that output to the Docker client, which sent it
+    to your terminal.
+
+To try something more ambitious, you can run an Ubuntu container with:
+ $ docker run -it ubuntu bash
+
+Share images, automate workflows, and more with a free Docker ID:
+ https://hub.docker.com/
+
+For more examples and ideas, visit:
+ https://docs.docker.com/get-started/
+
+Unable to find image 'nginx:alpine' locally
+alpine: Pulling from library/nginx
+b90627b8f429: Pulling fs layer
+77a945055765: Pulling fs layer
+6ce721e28a66: Pulling fs layer
+c1e509c390ee: Pulling fs layer
+d880aa91b03b: Pulling fs layer
+ef62e256298d: Pulling fs layer
+3429d57a3338: Pulling fs layer
+fe837e6077ba: Pulling fs layer
+d880aa91b03b: Waiting
+ef62e256298d: Waiting
+c1e509c390ee: Waiting
+3429d57a3338: Waiting
+fe837e6077ba: Waiting
+6ce721e28a66: Verifying Checksum
+6ce721e28a66: Download complete
+c1e509c390ee: Verifying Checksum
+c1e509c390ee: Download complete
+d880aa91b03b: Verifying Checksum
+d880aa91b03b: Download complete
+ef62e256298d: Verifying Checksum
+ef62e256298d: Download complete
+3429d57a3338: Download complete
+b90627b8f429: Verifying Checksum
+b90627b8f429: Download complete
+b90627b8f429: Pull complete
+77a945055765: Verifying Checksum
+77a945055765: Download complete
+77a945055765: Pull complete
+6ce721e28a66: Pull complete
+c1e509c390ee: Pull complete
+d880aa91b03b: Pull complete
+ef62e256298d: Pull complete
+3429d57a3338: Pull complete
+fe837e6077ba: Verifying Checksum
+fe837e6077ba: Download complete
+fe837e6077ba: Pull complete
+Digest: sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
+Status: Downloaded newer image for nginx:alpine
+f567a80e5233bfd4145451b86b65c2e971a7ac2367505113d2d178346a772f3b
+80/tcp -> 127.0.0.1:32768
+physical-ai-demo-98179
+physical-ai-demo-98179
+Файл доступен после stop/start
+physical-ai-demo-98179

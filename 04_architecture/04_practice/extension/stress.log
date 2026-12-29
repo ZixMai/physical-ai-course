@@ -1,0 +1,13 @@
+PROJECT/03_intro/05_practice/.venv/lib/python3.12/site-packages/jax/_src/interpreters/xla.py:119: RuntimeWarning: overflow encountered in cast
+  return np.asarray(x, dtypes.canonicalize_dtype(x.dtype))
+noise_0.012 10 {'steps': 150.0, 'reward': 491.2937, 'success': 0.7, 'grasp': 0.8, 'distance_m': 0.11647, 'peak_z': 0.27589, 'min_gap': 0.01498, 'reached': 0.3, 'lift_8cm': 0.8, 'closed': 1.0, 'final_width': 0.02769}
+noise_0.014 10 {'steps': 150.0, 'reward': 475.219, 'success': 0.5, 'grasp': 0.8, 'distance_m': 0.15923, 'peak_z': 0.26049, 'min_gap': 0.01751, 'reached': 0.3, 'lift_8cm': 0.8, 'closed': 1.0, 'final_width': 0.02008}
+noise_0.016 10 {'steps': 150.0, 'reward': 418.0353, 'success': 0.3, 'grasp': 0.5, 'distance_m': 0.2489, 'peak_z': 0.16452, 'min_gap': 0.02075, 'reached': 0.3, 'lift_8cm': 0.5, 'closed': 1.0, 'final_width': 0.01191}
+noise_0.018 10 {'steps': 150.0, 'reward': 445.2913, 'success': 0.4, 'grasp': 0.5, 'distance_m': 0.19824, 'peak_z': 0.19895, 'min_gap': 0.0227, 'reached': 0.4, 'lift_8cm': 0.6, 'closed': 1.0, 'final_width': 0.01587}
+shift_0.38 10 {'steps': 150.0, 'reward': 655.1507, 'success': 1.0, 'grasp': 1.0, 'distance_m': 0.01228, 'peak_z': 0.33484, 'min_gap': 0.00755, 'reached': 1.0, 'lift_8cm': 1.0, 'closed': 1.0, 'final_width': 0.0399}
+shift_0.36 10 {'steps': 150.0, 'reward': 640.4405, 'success': 1.0, 'grasp': 1.0, 'distance_m': 0.01561, 'peak_z': 0.33576, 'min_gap': 0.01027, 'reached': 1.0, 'lift_8cm': 1.0, 'closed': 1.0, 'final_width': 0.0399}
+shift_0.34 10 {'steps': 150.0, 'reward': 447.3379, 'success': 1.0, 'grasp': 1.0, 'distance_m': 0.01938, 'peak_z': 0.33712, 'min_gap': 0.0134, 'reached': 0.0, 'lift_8cm': 1.0, 'closed': 1.0, 'final_width': 0.0399}
+shift_0.32 10 {'steps': 150.0, 'reward': 440.4832, 'success': 1.0, 'grasp': 1.0, 'distance_m': 0.02324, 'peak_z': 0.33699, 'min_gap': 0.01666, 'reached': 0.0, 'lift_8cm': 1.0, 'closed': 1.0, 'final_width': 0.03993}
+shift_0.3 10 {'steps': 150.0, 'reward': 432.6877, 'success': 1.0, 'grasp': 1.0, 'distance_m': 0.02623, 'peak_z': 0.33775, 'min_gap': 0.02105, 'reached': 0.0, 'lift_8cm': 1.0, 'closed': 1.0, 'final_width': 0.0401}
+shift_0.28 10 {'steps': 150.0, 'reward': 263.7497, 'success': 0.0, 'grasp': 0.0, 'distance_m': 0.54136, 'peak_z': 0.03224, 'min_gap': 0.02581, 'reached': 0.0, 'lift_8cm': 0.0, 'closed': 1.0, 'final_width': 0.0}
+shift_0.26 10 {'steps': 150.0, 'reward': 443.6732, 'success': 1.0, 'grasp': 1.0, 'distance_m': 0.01735, 'peak_z': 0.32879, 'min_gap': 0.01312, 'reached': 0.1, 'lift_8cm': 1.0, 'closed': 1.0, 'final_width': 0.03992}

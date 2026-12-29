@@ -1,0 +1,78 @@
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets:
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Observation and action dimensions: 66 8
+PROJECT/03_intro/05_practice/.venv/lib/python3.12/site-packages/jax/_src/interpreters/xla.py:119: RuntimeWarning: overflow encountered in cast
+  return np.asarray(x, dtypes.canonicalize_dtype(x.dtype))
+baseline_full {'seed': 42, 'steps': 150, 'reward': 458.64037108421326, 'grasp': 0, 'success': 0, 'distance_m': 0.2643305756659007, 'max_z_m': np.float64(0.03353289142251015), 'displacement_m': np.float64(0.13319892370922393), 'arm_travel_rad': np.float32(3.4421623)}
+baseline_full {'seed': 43, 'steps': 150, 'reward': 453.8121981024742, 'grasp': 0, 'success': 0, 'distance_m': 0.4672852243854674, 'max_z_m': np.float64(0.03619679436087608), 'displacement_m': np.float64(0.22275327961811953), 'arm_travel_rad': np.float32(5.0512404)}
+baseline_full {'seed': 44, 'steps': 150, 'reward': 474.94115340709686, 'grasp': 0, 'success': 0, 'distance_m': 0.45048906237568487, 'max_z_m': np.float64(0.030086597427725792), 'displacement_m': np.float64(0.037552378036609844), 'arm_travel_rad': np.float32(2.0630054)}
+baseline_full {'seed': 45, 'steps': 150, 'reward': 469.6880866289139, 'grasp': 0, 'success': 0, 'distance_m': 0.38173610452309087, 'max_z_m': np.float64(0.030091848224401474), 'displacement_m': np.float64(0.020531280910554655), 'arm_travel_rad': np.float32(2.3883362)}
+baseline_full {'seed': 46, 'steps': 150, 'reward': 476.36042153835297, 'grasp': 0, 'success': 0, 'distance_m': 0.40476732627686207, 'max_z_m': np.float64(0.030294887721538544), 'displacement_m': np.float64(0.016504445622632435), 'arm_travel_rad': np.float32(2.1622777)}
+baseline_full {'seed': 47, 'steps': 150, 'reward': 300.22357004880905, 'grasp': 0, 'success': 0, 'distance_m': 0.35742962852066307, 'max_z_m': np.float64(0.03930466249585152), 'displacement_m': np.float64(0.10082724704879449), 'arm_travel_rad': np.float32(4.6305833)}
+baseline_full {'seed': 48, 'steps': 150, 'reward': 398.1255229115486, 'grasp': 0, 'success': 0, 'distance_m': 0.3825309334596441, 'max_z_m': np.float64(0.039110809564590454), 'displacement_m': np.float64(0.08863750843656241), 'arm_travel_rad': np.float32(5.2422376)}
+baseline_full {'seed': 49, 'steps': 150, 'reward': 469.1032683253288, 'grasp': 0, 'success': 0, 'distance_m': 0.436982488660009, 'max_z_m': np.float64(0.03006664104759693), 'displacement_m': np.float64(0.012575067677992869), 'arm_travel_rad': np.float32(2.1843853)}
+baseline_full {'seed': 50, 'steps': 150, 'reward': 482.3565742969513, 'grasp': 0, 'success': 0, 'distance_m': 0.3872414044670889, 'max_z_m': np.float64(0.030192265287041664), 'displacement_m': np.float64(0.025060480422753998), 'arm_travel_rad': np.float32(2.0154846)}
+baseline_full {'seed': 51, 'steps': 150, 'reward': 440.03167963027954, 'grasp': 0, 'success': 0, 'distance_m': 0.38355629945451847, 'max_z_m': np.float64(0.029999999329447746), 'displacement_m': np.float64(6.120465695858002e-05), 'arm_travel_rad': np.float32(2.1615303)}
+shift_xy {'seed': 42, 'steps': 150, 'reward': 477.74396991729736, 'grasp': 0, 'success': 0, 'distance_m': 0.3582112890532641, 'max_z_m': np.float64(0.0302775576710701), 'displacement_m': np.float64(0.027011342395740625), 'arm_travel_rad': np.float32(2.2115707)}
+shift_xy {'seed': 43, 'steps': 150, 'reward': 484.4853460788727, 'grasp': 0, 'success': 0, 'distance_m': 0.40624735174156407, 'max_z_m': np.float64(0.030455050989985466), 'displacement_m': np.float64(0.050800167776536634), 'arm_travel_rad': np.float32(2.2053335)}
+shift_xy {'seed': 44, 'steps': 150, 'reward': 473.5166330933571, 'grasp': 0, 'success': 0, 'distance_m': 0.3640065077256352, 'max_z_m': np.float64(0.03015650063753128), 'displacement_m': np.float64(0.015376005353704073), 'arm_travel_rad': np.float32(2.0506837)}
+shift_xy {'seed': 45, 'steps': 150, 'reward': 482.6203911304474, 'grasp': 0, 'success': 0, 'distance_m': 0.49709418885344225, 'max_z_m': np.float64(0.030146343633532524), 'displacement_m': np.float64(0.04064155147800566), 'arm_travel_rad': np.float32(2.2641718)}
+shift_xy {'seed': 46, 'steps': 150, 'reward': 484.63971412181854, 'grasp': 0, 'success': 0, 'distance_m': 0.42059950434395116, 'max_z_m': np.float64(0.030464688315987587), 'displacement_m': np.float64(0.05805956675825317), 'arm_travel_rad': np.float32(2.3834658)}
+shift_xy {'seed': 47, 'steps': 150, 'reward': 485.4224290251732, 'grasp': 0, 'success': 0, 'distance_m': 0.34716111491376966, 'max_z_m': np.float64(0.03053232841193676), 'displacement_m': np.float64(0.04733209939879908), 'arm_travel_rad': np.float32(2.2067633)}
+shift_xy {'seed': 48, 'steps': 150, 'reward': 484.59839326143265, 'grasp': 0, 'success': 0, 'distance_m': 0.40091433422221573, 'max_z_m': np.float64(0.030558627098798752), 'displacement_m': np.float64(0.05737123401455721), 'arm_travel_rad': np.float32(2.2638593)}
+shift_xy {'seed': 49, 'steps': 150, 'reward': 484.42853474617004, 'grasp': 0, 'success': 0, 'distance_m': 0.5710404755005071, 'max_z_m': np.float64(0.030278725549578667), 'displacement_m': np.float64(0.04890472347474021), 'arm_travel_rad': np.float32(2.3789434)}
+shift_xy {'seed': 50, 'steps': 150, 'reward': 484.9543548822403, 'grasp': 0, 'success': 0, 'distance_m': 0.506456583527088, 'max_z_m': np.float64(0.030450759455561638), 'displacement_m': np.float64(0.055618471922789355), 'arm_travel_rad': np.float32(2.4452903)}
+shift_xy {'seed': 51, 'steps': 150, 'reward': 483.6198146343231, 'grasp': 0, 'success': 0, 'distance_m': 0.39843584612994204, 'max_z_m': np.float64(0.030479414388537407), 'displacement_m': np.float64(0.0317864108437556), 'arm_travel_rad': np.float32(2.1052363)}
+noise_small {'seed': 42, 'steps': 150, 'reward': 457.34293419122696, 'grasp': 0, 'success': 0, 'distance_m': 0.258633677641455, 'max_z_m': np.float64(0.031750068068504333), 'displacement_m': np.float64(0.12396471066476202), 'arm_travel_rad': np.float32(3.6253352)}
+noise_small {'seed': 43, 'steps': 150, 'reward': 477.7768204212189, 'grasp': 0, 'success': 0, 'distance_m': 0.5539487338797253, 'max_z_m': np.float64(0.07782464474439621), 'displacement_m': np.float64(0.385562531713915), 'arm_travel_rad': np.float32(5.614662)}
+noise_small {'seed': 44, 'steps': 150, 'reward': 476.378680229187, 'grasp': 0, 'success': 0, 'distance_m': 0.448285406755281, 'max_z_m': np.float64(0.030063485726714134), 'displacement_m': np.float64(0.03497220637690825), 'arm_travel_rad': np.float32(2.470146)}
+noise_small {'seed': 45, 'steps': 150, 'reward': 469.3702938556671, 'grasp': 0, 'success': 0, 'distance_m': 0.3857313419798182, 'max_z_m': np.float64(0.030392847955226898), 'displacement_m': np.float64(0.02990506852418342), 'arm_travel_rad': np.float32(2.5960686)}
+noise_small {'seed': 46, 'steps': 150, 'reward': 472.1053724884987, 'grasp': 0, 'success': 0, 'distance_m': 0.4039663015135537, 'max_z_m': np.float64(0.03022342175245285), 'displacement_m': np.float64(0.02109912327119847), 'arm_travel_rad': np.float32(2.2886827)}
+noise_small {'seed': 47, 'steps': 150, 'reward': 464.3928853869438, 'grasp': 0, 'success': 0, 'distance_m': 0.3120694538442253, 'max_z_m': np.float64(0.03023807890713215), 'displacement_m': np.float64(0.027330073510815883), 'arm_travel_rad': np.float32(2.4242268)}
+noise_small {'seed': 48, 'steps': 150, 'reward': 468.61795967817307, 'grasp': 0, 'success': 0, 'distance_m': 0.3482121624169478, 'max_z_m': np.float64(0.03440530598163605), 'displacement_m': np.float64(0.03560136327438344), 'arm_travel_rad': np.float32(2.9803462)}
+noise_small {'seed': 49, 'steps': 150, 'reward': 463.76039415597916, 'grasp': 0, 'success': 0, 'distance_m': 0.43558557545520277, 'max_z_m': np.float64(0.029999999329447746), 'displacement_m': np.float64(0.00021401261718591625), 'arm_travel_rad': np.float32(2.211471)}
+noise_small {'seed': 50, 'steps': 150, 'reward': 481.64493691921234, 'grasp': 0, 'success': 0, 'distance_m': 0.3862623345581732, 'max_z_m': np.float64(0.030194902792572975), 'displacement_m': np.float64(0.026435071881638475), 'arm_travel_rad': np.float32(2.2608557)}
+noise_small {'seed': 51, 'steps': 150, 'reward': 440.61910033226013, 'grasp': 0, 'success': 0, 'distance_m': 0.38355629945451847, 'max_z_m': np.float64(0.029999999329447746), 'displacement_m': np.float64(6.120465695858002e-05), 'arm_travel_rad': np.float32(2.3615046)}
+noise_large {'seed': 42, 'steps': 150, 'reward': 383.814073741436, 'grasp': 0, 'success': 0, 'distance_m': 0.2882567227295566, 'max_z_m': np.float64(0.038625672459602356), 'displacement_m': np.float64(0.13188450128748697), 'arm_travel_rad': np.float32(6.132692)}
+noise_large {'seed': 43, 'steps': 150, 'reward': 147.16740894317627, 'grasp': 0, 'success': 0, 'distance_m': 0.519982845068407, 'max_z_m': np.float64(0.04598679766058922), 'displacement_m': np.float64(0.26679672774410274), 'arm_travel_rad': np.float32(9.940086)}
+noise_large {'seed': 44, 'steps': 150, 'reward': 430.1700170636177, 'grasp': 0, 'success': 0, 'distance_m': 0.3904705041273693, 'max_z_m': np.float64(0.04321684315800667), 'displacement_m': np.float64(0.05431767410522922), 'arm_travel_rad': np.float32(6.867951)}
+noise_large {'seed': 45, 'steps': 150, 'reward': 443.5265952348709, 'grasp': 0, 'success': 0, 'distance_m': 0.3703807726444325, 'max_z_m': np.float64(0.03036322258412838), 'displacement_m': np.float64(0.013279081688185548), 'arm_travel_rad': np.float32(4.305337)}
+noise_large {'seed': 46, 'steps': 150, 'reward': 332.9897515773773, 'grasp': 0, 'success': 0, 'distance_m': 0.5203891754807453, 'max_z_m': np.float64(0.04423246160149574), 'displacement_m': np.float64(0.15059848880825394), 'arm_travel_rad': np.float32(5.6251516)}
+noise_large {'seed': 47, 'steps': 150, 'reward': 409.7565625309944, 'grasp': 0, 'success': 0, 'distance_m': 0.3066862079714102, 'max_z_m': np.float64(0.03095052018761635), 'displacement_m': np.float64(0.020047141278034312), 'arm_travel_rad': np.float32(4.79734)}
+noise_large {'seed': 48, 'steps': 150, 'reward': 439.23701000213623, 'grasp': 0, 'success': 0, 'distance_m': 0.35562970911512076, 'max_z_m': np.float64(0.030885960906744003), 'displacement_m': np.float64(0.044297136880012765), 'arm_travel_rad': np.float32(4.090659)}
+noise_large {'seed': 49, 'steps': 150, 'reward': 439.823454618454, 'grasp': 0, 'success': 0, 'distance_m': 0.4385661533109199, 'max_z_m': np.float64(0.03060980513691902), 'displacement_m': np.float64(0.022421031720507724), 'arm_travel_rad': np.float32(4.506063)}
+noise_large {'seed': 50, 'steps': 150, 'reward': 445.9060312509537, 'grasp': 0, 'success': 0, 'distance_m': 0.3866496057610439, 'max_z_m': np.float64(0.030638759955763817), 'displacement_m': np.float64(0.02294095627446908), 'arm_travel_rad': np.float32(4.275303)}
+noise_large {'seed': 51, 'steps': 150, 'reward': 426.28866267204285, 'grasp': 0, 'success': 0, 'distance_m': 0.38355629945451847, 'max_z_m': np.float64(0.029999999329447746), 'displacement_m': np.float64(6.120465695858002e-05), 'arm_travel_rad': np.float32(3.9123354)}

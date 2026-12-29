@@ -1,0 +1,53 @@
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets:
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+PROJECT/03_intro/05_practice/.venv/lib/python3.12/site-packages/jax/_src/interpreters/xla.py:119: RuntimeWarning: overflow encountered in cast
+  return np.asarray(x, dtypes.canonicalize_dtype(x.dtype))
+wnoise_0.0052 10 {'steps': 150.0, 'reward': 513.5365, 'success': 0.5, 'grasp': 0.6, 'distance_m': 0.17228, 'peak_z': 0.23104, 'min_gap': 0.04004, 'reached': 0.4, 'lift_8cm': 0.6, 'closed': 1.0, 'final_width': 0.02394}
+wnoise_0.0054 10 {'steps': 150.0, 'reward': 506.4016, 'success': 0.5, 'grasp': 0.6, 'distance_m': 0.17003, 'peak_z': 0.22989, 'min_gap': 0.04558, 'reached': 0.4, 'lift_8cm': 0.6, 'closed': 1.0, 'final_width': 0.0238}
+wnoise_0.0055 10 {'steps': 150.0, 'reward': 463.2517, 'success': 0.5, 'grasp': 0.6, 'distance_m': 0.17152, 'peak_z': 0.22937, 'min_gap': 0.04754, 'reached': 0.3, 'lift_8cm': 0.6, 'closed': 1.0, 'final_width': 0.02379}
+wnoise_0.0056 10 {'steps': 150.0, 'reward': 460.0998, 'success': 0.5, 'grasp': 0.6, 'distance_m': 0.17231, 'peak_z': 0.22881, 'min_gap': 0.05124, 'reached': 0.3, 'lift_8cm': 0.6, 'closed': 1.0, 'final_width': 0.02379}
+wnoise_0.0058 10 {'steps': 150.0, 'reward': 302.3085, 'success': 0.3, 'grasp': 0.3, 'distance_m': 0.27687, 'peak_z': 0.13364, 'min_gap': 0.0671, 'reached': 0.2, 'lift_8cm': 0.3, 'closed': 1.0, 'final_width': 0.01181}
+wshift_0.27 10 {'steps': 150.0, 'reward': 380.9239, 'success': 1.0, 'grasp': 1.0, 'distance_m': 0.02531, 'peak_z': 0.30659, 'min_gap': 0.0188, 'reached': 0.0, 'lift_8cm': 1.0, 'closed': 1.0, 'final_width': 0.03991}
+wshift_0.26 10 {'steps': 150.0, 'reward': 297.4485, 'success': 0.5, 'grasp': 0.6, 'distance_m': 0.23663, 'peak_z': 0.21448, 'min_gap': 0.02111, 'reached': 0.0, 'lift_8cm': 0.6, 'closed': 1.0, 'final_width': 0.02707}
+wshift_0.25 10 {'steps': 150.0, 'reward': 157.8527, 'success': 0.0, 'grasp': 0.0, 'distance_m': 0.57916, 'peak_z': 0.03099, 'min_gap': 0.02508, 'reached': 0.0, 'lift_8cm': 0.0, 'closed': 1.0, 'final_width': 0.03796}
+wshift_0.24 10 {'steps': 150.0, 'reward': 157.3652, 'success': 0.0, 'grasp': 0.0, 'distance_m': 0.59104, 'peak_z': 0.03073, 'min_gap': 0.02704, 'reached': 0.0, 'lift_8cm': 0.0, 'closed': 1.0, 'final_width': 0.03864}
+wshift_0.23 10 {'steps': 150.0, 'reward': 155.3275, 'success': 0.0, 'grasp': 0.0, 'distance_m': 0.59853, 'peak_z': 0.0307, 'min_gap': 0.02902, 'reached': 0.0, 'lift_8cm': 0.0, 'closed': 1.0, 'final_width': 0.04118}
+wshift_0.9 10 {'steps': 150.0, 'reward': 434.8808, 'success': 1.0, 'grasp': 1.0, 'distance_m': 0.029, 'peak_z': 0.3372, 'min_gap': 0.01252, 'reached': 0.3, 'lift_8cm': 1.0, 'closed': 1.0, 'final_width': 0.0399}
+wshift_0.91 10 {'steps': 150.0, 'reward': 188.6784, 'success': 0.0, 'grasp': 0.0, 'distance_m': 0.40205, 'peak_z': 0.03471, 'min_gap': 0.02761, 'reached': 0.0, 'lift_8cm': 0.0, 'closed': 1.0, 'final_width': 1e-05}
+wshift_0.92 10 {'steps': 150.0, 'reward': 249.8585, 'success': 0.0, 'grasp': 0.0, 'distance_m': 0.40903, 'peak_z': 0.0346, 'min_gap': 0.04529, 'reached': 0.0, 'lift_8cm': 0.0, 'closed': 0.0, 'final_width': 0.08}
+wshift_0.93 10 {'steps': 150.0, 'reward': 253.173, 'success': 0.0, 'grasp': 0.0, 'distance_m': 0.39778, 'peak_z': 0.03, 'min_gap': 0.07558, 'reached': 0.0, 'lift_8cm': 0.0, 'closed': 0.0, 'final_width': 0.08}
+wshift_0.94 10 {'steps': 150.0, 'reward': 256.3438, 'success': 0.0, 'grasp': 0.0, 'distance_m': 0.40309, 'peak_z': 0.03, 'min_gap': 0.09307, 'reached': 0.0, 'lift_8cm': 0.0, 'closed': 0.0, 'final_width': 0.08}
+wshift_0.95 10 {'steps': 150.0, 'reward': 258.6993, 'success': 0.0, 'grasp': 0.0, 'distance_m': 0.40857, 'peak_z': 0.03, 'min_gap': 0.09582, 'reached': 0.0, 'lift_8cm': 0.0, 'closed': 0.0, 'final_width': 0.08}

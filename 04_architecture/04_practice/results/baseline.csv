@@ -1,0 +1,2 @@
+seed,steps,reward,grasp,success,distance_m,max_z_m,displacement_m,arm_travel_rad
+42,150,307.226337492466,0,0,0.22826174661893275,0.029999999329447746,6.11972063779831e-05,3.984275

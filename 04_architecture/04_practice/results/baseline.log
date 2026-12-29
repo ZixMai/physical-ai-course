@@ -1,0 +1,2472 @@
+Среда:            PandaPickCube
+Устройство:       cpu
+Параллельных сред: 64
+Итерации:         101
+Лог/чекпоинты:    logs/baseline
+
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+Конфиг сохранён: logs/baseline/config.json
+--------------------------------------------------------------------------------
+Resolved observation sets:
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+============================================================
+  Начинаю обучение...
+============================================================
+
+Could not find git repository in PROJECT/03_intro/05_practice/.venv/lib/python3.12/site-packages/rsl_rl/__init__.py. Skipping.
+PROJECT/03_intro/05_practice/.venv/lib/python3.12/site-packages/jax/_src/interpreters/xla.py:119: RuntimeWarning: overflow encountered in cast
+  return np.asarray(x, dtypes.canonicalize_dtype(x.dtype))
+################################################################################
+                            Learning iteration 0/101
+
+                            Total steps: 2560
+                       Steps per second: 530
+                        Collection time: 4.693s
+                          Learning time: 0.135s
+                        Mean value loss: 37.6335
+                    Mean surrogate loss: 0.0067
+                      Mean entropy loss: -11.3513
+                          Learning rate: 1e-05
+                        Mean policy std: 1
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.0440
+        Mean episode no_floor_collision: 1.0000
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.7183
+--------------------------------------------------------------------------------
+                         Iteration time: 4.83s
+                           Time elapsed: 0:00:04
+                                    ETA: 0:08:02
+
+################################################################################
+                            Learning iteration 1/101
+
+                            Total steps: 5120
+                       Steps per second: 6621
+                        Collection time: 0.256s
+                          Learning time: 0.131s
+                        Mean value loss: 23.3717
+                    Mean surrogate loss: -0.0071
+                      Mean entropy loss: -11.3500
+                          Learning rate: 0.0002563
+                        Mean policy std: 0.9996
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.0293
+        Mean episode no_floor_collision: 0.9922
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.4955
+--------------------------------------------------------------------------------
+                         Iteration time: 0.39s
+                           Time elapsed: 0:00:05
+                                    ETA: 0:04:18
+
+################################################################################
+                            Learning iteration 2/101
+
+                            Total steps: 7680
+                       Steps per second: 6620
+                        Collection time: 0.257s
+                          Learning time: 0.130s
+                        Mean value loss: 15.9355
+                    Mean surrogate loss: -0.0096
+                      Mean entropy loss: -11.3499
+                          Learning rate: 7.594e-05
+                        Mean policy std: 1
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.0231
+        Mean episode no_floor_collision: 0.9945
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.3720
+--------------------------------------------------------------------------------
+                         Iteration time: 0.39s
+                           Time elapsed: 0:00:05
+                                    ETA: 0:03:02
+
+################################################################################
+                            Learning iteration 3/101
+
+                            Total steps: 10240
+                       Steps per second: 6694
+                        Collection time: 0.251s
+                          Learning time: 0.131s
+                        Mean value loss: 10.9594
+                    Mean surrogate loss: -0.0088
+                      Mean entropy loss: -11.3543
+                            Mean reward: 77.14
+                    Mean episode length: 150.00
+                          Learning rate: 3.375e-05
+                        Mean policy std: 1.001
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.0313
+        Mean episode no_floor_collision: 1.0000
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.4348
+--------------------------------------------------------------------------------
+                         Iteration time: 0.38s
+                           Time elapsed: 0:00:05
+                                    ETA: 0:02:25
+
+################################################################################
+                            Learning iteration 4/101
+
+                            Total steps: 12800
+                       Steps per second: 6600
+                        Collection time: 0.252s
+                          Learning time: 0.136s
+                        Mean value loss: 46.0840
+                    Mean surrogate loss: -0.0103
+                      Mean entropy loss: -11.3594
+                            Mean reward: 77.14
+                    Mean episode length: 150.00
+                          Learning rate: 0.0003844
+                        Mean policy std: 1.001
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.0792
+        Mean episode no_floor_collision: 0.9949
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.6157
+--------------------------------------------------------------------------------
+                         Iteration time: 0.39s
+                           Time elapsed: 0:00:06
+                                    ETA: 0:02:02
+
+################################################################################
+                            Learning iteration 5/101
+
+                            Total steps: 15360
+                       Steps per second: 5786
+                        Collection time: 0.306s
+                          Learning time: 0.137s
+                        Mean value loss: 53.1036
+                    Mean surrogate loss: -0.0095
+                      Mean entropy loss: -11.3754
+                            Mean reward: 77.14
+                    Mean episode length: 150.00
+                          Learning rate: 0.0005767
+                        Mean policy std: 1.005
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.0970
+        Mean episode no_floor_collision: 0.8949
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.4176
+--------------------------------------------------------------------------------
+                         Iteration time: 0.44s
+                           Time elapsed: 0:00:06
+                                    ETA: 0:01:47
+
+################################################################################
+                            Learning iteration 6/101
+
+                            Total steps: 17920
+                       Steps per second: 5322
+                        Collection time: 0.335s
+                          Learning time: 0.146s
+                        Mean value loss: 69.2968
+                    Mean surrogate loss: -0.0117
+                      Mean entropy loss: -11.3997
+                            Mean reward: 77.14
+                    Mean episode length: 150.00
+                          Learning rate: 1e-05
+                        Mean policy std: 1.006
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.1193
+        Mean episode no_floor_collision: 0.6887
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.3236
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:07
+                                    ETA: 0:01:37
+
+################################################################################
+                            Learning iteration 7/101
+
+                            Total steps: 20480
+                       Steps per second: 6037
+                        Collection time: 0.293s
+                          Learning time: 0.131s
+                        Mean value loss: 36.7704
+                    Mean surrogate loss: -0.0109
+                      Mean entropy loss: -11.4011
+                            Mean reward: 99.55
+                    Mean episode length: 150.00
+                          Learning rate: 0.0001139
+                        Mean policy std: 1.006
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.1119
+        Mean episode no_floor_collision: 0.7930
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.5394
+--------------------------------------------------------------------------------
+                         Iteration time: 0.42s
+                           Time elapsed: 0:00:07
+                                    ETA: 0:01:29
+
+################################################################################
+                            Learning iteration 8/101
+
+                            Total steps: 23040
+                       Steps per second: 6001
+                        Collection time: 0.295s
+                          Learning time: 0.132s
+                        Mean value loss: 116.6503
+                    Mean surrogate loss: -0.0105
+                      Mean entropy loss: -11.3982
+                            Mean reward: 99.55
+                    Mean episode length: 150.00
+                          Learning rate: 0.0003844
+                        Mean policy std: 1.006
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.1756
+        Mean episode no_floor_collision: 0.9227
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.5558
+--------------------------------------------------------------------------------
+                         Iteration time: 0.43s
+                           Time elapsed: 0:00:08
+                                    ETA: 0:01:23
+
+################################################################################
+                            Learning iteration 9/101
+
+                            Total steps: 25600
+                       Steps per second: 5591
+                        Collection time: 0.324s
+                          Learning time: 0.134s
+                        Mean value loss: 101.8279
+                    Mean surrogate loss: -0.0110
+                      Mean entropy loss: -11.4057
+                            Mean reward: 99.55
+                    Mean episode length: 150.00
+                          Learning rate: 0.0001709
+                        Mean policy std: 1.008
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.1897
+        Mean episode no_floor_collision: 0.7203
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.4127
+--------------------------------------------------------------------------------
+                         Iteration time: 0.46s
+                           Time elapsed: 0:00:08
+                                    ETA: 0:01:18
+
+################################################################################
+                           Learning iteration 10/101
+
+                            Total steps: 28160
+                       Steps per second: 5604
+                        Collection time: 0.325s
+                          Learning time: 0.132s
+                        Mean value loss: 122.5380
+                    Mean surrogate loss: -0.0138
+                      Mean entropy loss: -11.4133
+                            Mean reward: 99.55
+                    Mean episode length: 150.00
+                          Learning rate: 0.0001139
+                        Mean policy std: 1.008
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.2220
+        Mean episode no_floor_collision: 0.4727
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.3013
+--------------------------------------------------------------------------------
+                         Iteration time: 0.46s
+                           Time elapsed: 0:00:09
+                                    ETA: 0:01:14
+
+################################################################################
+                           Learning iteration 11/101
+
+                            Total steps: 30720
+                       Steps per second: 6180
+                        Collection time: 0.279s
+                          Learning time: 0.135s
+                        Mean value loss: 48.9551
+                    Mean surrogate loss: -0.0130
+                      Mean entropy loss: -11.4130
+                            Mean reward: 142.75
+                    Mean episode length: 150.00
+                          Learning rate: 7.594e-05
+                        Mean policy std: 1.008
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.1468
+        Mean episode no_floor_collision: 0.8328
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.5973
+--------------------------------------------------------------------------------
+                         Iteration time: 0.41s
+                           Time elapsed: 0:00:09
+                                    ETA: 0:01:10
+
+################################################################################
+                           Learning iteration 12/101
+
+                            Total steps: 33280
+                       Steps per second: 5436
+                        Collection time: 0.336s
+                          Learning time: 0.134s
+                        Mean value loss: 146.5913
+                    Mean surrogate loss: -0.0061
+                      Mean entropy loss: -11.4133
+                            Mean reward: 142.75
+                    Mean episode length: 150.00
+                          Learning rate: 1e-05
+                        Mean policy std: 1.008
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.2290
+        Mean episode no_floor_collision: 0.8020
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.4643
+--------------------------------------------------------------------------------
+                         Iteration time: 0.47s
+                           Time elapsed: 0:00:09
+                                    ETA: 0:01:07
+
+################################################################################
+                           Learning iteration 13/101
+
+                            Total steps: 35840
+                       Steps per second: 5643
+                        Collection time: 0.325s
+                          Learning time: 0.129s
+                        Mean value loss: 112.1319
+                    Mean surrogate loss: -0.0109
+                      Mean entropy loss: -11.4119
+                            Mean reward: 142.75
+                    Mean episode length: 150.00
+                          Learning rate: 5.063e-05
+                        Mean policy std: 1.007
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.2328
+        Mean episode no_floor_collision: 0.4688
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.3171
+--------------------------------------------------------------------------------
+                         Iteration time: 0.45s
+                           Time elapsed: 0:00:10
+                                    ETA: 0:01:04
+
+################################################################################
+                           Learning iteration 14/101
+
+                            Total steps: 38400
+                       Steps per second: 5512
+                        Collection time: 0.331s
+                          Learning time: 0.134s
+                        Mean value loss: 114.4862
+                    Mean surrogate loss: -0.0124
+                      Mean entropy loss: -11.4079
+                            Mean reward: 168.89
+                    Mean episode length: 150.00
+                          Learning rate: 0.0002563
+                        Mean policy std: 1.007
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.2498
+        Mean episode no_floor_collision: 0.3418
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2265
+--------------------------------------------------------------------------------
+                         Iteration time: 0.46s
+                           Time elapsed: 0:00:10
+                                    ETA: 0:01:02
+
+################################################################################
+                           Learning iteration 15/101
+
+                            Total steps: 40960
+                       Steps per second: 6415
+                        Collection time: 0.266s
+                          Learning time: 0.133s
+                        Mean value loss: 75.6565
+                    Mean surrogate loss: -0.0113
+                      Mean entropy loss: -11.4050
+                            Mean reward: 168.89
+                    Mean episode length: 150.00
+                          Learning rate: 0.0002563
+                        Mean policy std: 1.008
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.1554
+        Mean episode no_floor_collision: 0.9809
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.6640
+--------------------------------------------------------------------------------
+                         Iteration time: 0.40s
+                           Time elapsed: 0:00:11
+                                    ETA: 0:00:59
+
+################################################################################
+                           Learning iteration 16/101
+
+                            Total steps: 43520
+                       Steps per second: 5692
+                        Collection time: 0.319s
+                          Learning time: 0.130s
+                        Mean value loss: 179.8885
+                    Mean surrogate loss: -0.0112
+                      Mean entropy loss: -11.4196
+                            Mean reward: 168.89
+                    Mean episode length: 150.00
+                          Learning rate: 7.594e-05
+                        Mean policy std: 1.009
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.2959
+        Mean episode no_floor_collision: 0.7812
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.4281
+--------------------------------------------------------------------------------
+                         Iteration time: 0.45s
+                           Time elapsed: 0:00:11
+                                    ETA: 0:00:57
+
+################################################################################
+                           Learning iteration 17/101
+
+                            Total steps: 46080
+                       Steps per second: 5526
+                        Collection time: 0.331s
+                          Learning time: 0.132s
+                        Mean value loss: 188.9548
+                    Mean surrogate loss: -0.0102
+                      Mean entropy loss: -11.4219
+                            Mean reward: 168.89
+                    Mean episode length: 150.00
+                          Learning rate: 0.0002563
+                        Mean policy std: 1.009
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.3367
+        Mean episode no_floor_collision: 0.5168
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.3017
+--------------------------------------------------------------------------------
+                         Iteration time: 0.46s
+                           Time elapsed: 0:00:12
+                                    ETA: 0:00:56
+
+################################################################################
+                           Learning iteration 18/101
+
+                            Total steps: 48640
+                       Steps per second: 5502
+                        Collection time: 0.325s
+                          Learning time: 0.141s
+                        Mean value loss: 111.8172
+                    Mean surrogate loss: -0.0097
+                      Mean entropy loss: -11.4248
+                            Mean reward: 202.32
+                    Mean episode length: 150.00
+                          Learning rate: 7.594e-05
+                        Mean policy std: 1.009
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.2813
+        Mean episode no_floor_collision: 0.5266
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.3789
+--------------------------------------------------------------------------------
+                         Iteration time: 0.47s
+                           Time elapsed: 0:00:12
+                                    ETA: 0:00:54
+
+################################################################################
+                           Learning iteration 19/101
+
+                            Total steps: 51200
+                       Steps per second: 5388
+                        Collection time: 0.327s
+                          Learning time: 0.148s
+                        Mean value loss: 131.7677
+                    Mean surrogate loss: -0.0070
+                      Mean entropy loss: -11.4195
+                            Mean reward: 202.32
+                    Mean episode length: 150.00
+                          Learning rate: 0.0003844
+                        Mean policy std: 1.008
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.2411
+        Mean episode no_floor_collision: 0.9500
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.5568
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:13
+                                    ETA: 0:00:53
+
+################################################################################
+                           Learning iteration 20/101
+
+                            Total steps: 53760
+                       Steps per second: 5514
+                        Collection time: 0.331s
+                          Learning time: 0.134s
+                        Mean value loss: 158.4263
+                    Mean surrogate loss: -0.0134
+                      Mean entropy loss: -11.4139
+                            Mean reward: 203.29
+                    Mean episode length: 149.23
+                          Learning rate: 5.063e-05
+                        Mean policy std: 1.008
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.3182
+        Mean episode no_floor_collision: 0.6301
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.3694
+--------------------------------------------------------------------------------
+                         Iteration time: 0.46s
+                           Time elapsed: 0:00:13
+                                    ETA: 0:00:51
+
+################################################################################
+                           Learning iteration 21/101
+
+                            Total steps: 56320
+                       Steps per second: 5567
+                        Collection time: 0.330s
+                          Learning time: 0.130s
+                        Mean value loss: 159.9736
+                    Mean surrogate loss: -0.0132
+                      Mean entropy loss: -11.4226
+                            Mean reward: 203.29
+                    Mean episode length: 149.23
+                          Learning rate: 0.0002563
+                        Mean policy std: 1.01
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.3459
+        Mean episode no_floor_collision: 0.4469
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2716
+--------------------------------------------------------------------------------
+                         Iteration time: 0.46s
+                           Time elapsed: 0:00:14
+                                    ETA: 0:00:50
+
+################################################################################
+                           Learning iteration 22/101
+
+                            Total steps: 58880
+                       Steps per second: 5929
+                        Collection time: 0.296s
+                          Learning time: 0.136s
+                        Mean value loss: 58.3313
+                    Mean surrogate loss: -0.0136
+                      Mean entropy loss: -11.4274
+                            Mean reward: 218.57
+                    Mean episode length: 149.23
+                          Learning rate: 0.0002563
+                        Mean policy std: 1.01
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.2425
+        Mean episode no_floor_collision: 0.6797
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.4809
+--------------------------------------------------------------------------------
+                         Iteration time: 0.43s
+                           Time elapsed: 0:00:14
+                                    ETA: 0:00:49
+
+################################################################################
+                           Learning iteration 23/101
+
+                            Total steps: 61440
+                       Steps per second: 5729
+                        Collection time: 0.314s
+                          Learning time: 0.133s
+                        Mean value loss: 190.6736
+                    Mean surrogate loss: -0.0124
+                      Mean entropy loss: -11.4321
+                            Mean reward: 218.57
+                    Mean episode length: 149.23
+                          Learning rate: 0.0001139
+                        Mean policy std: 1.011
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.3168
+        Mean episode no_floor_collision: 0.8750
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.5019
+--------------------------------------------------------------------------------
+                         Iteration time: 0.45s
+                           Time elapsed: 0:00:14
+                                    ETA: 0:00:47
+
+################################################################################
+                           Learning iteration 24/101
+
+                            Total steps: 64000
+                       Steps per second: 5361
+                        Collection time: 0.339s
+                          Learning time: 0.139s
+                        Mean value loss: 199.5864
+                    Mean surrogate loss: -0.0099
+                      Mean entropy loss: -11.4334
+                            Mean reward: 218.91
+                    Mean episode length: 149.23
+                          Learning rate: 5.063e-05
+                        Mean policy std: 1.01
+                Mean episode box_target: 0.0000
+               Mean episode gripper_box: 0.4001
+        Mean episode no_floor_collision: 0.4820
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.3379
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:15
+                                    ETA: 0:00:46
+
+################################################################################
+                           Learning iteration 25/101
+
+                            Total steps: 66560
+                       Steps per second: 5419
+                        Collection time: 0.337s
+                          Learning time: 0.136s
+                        Mean value loss: 224.4114
+                    Mean surrogate loss: -0.0124
+                      Mean entropy loss: -11.4315
+                            Mean reward: 218.91
+                    Mean episode length: 149.23
+                          Learning rate: 0.0001139
+                        Mean policy std: 1.01
+                Mean episode box_target: 0.0001
+               Mean episode gripper_box: 0.4479
+        Mean episode no_floor_collision: 0.2309
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.1974
+--------------------------------------------------------------------------------
+                         Iteration time: 0.47s
+                           Time elapsed: 0:00:15
+                                    ETA: 0:00:45
+
+################################################################################
+                           Learning iteration 26/101
+
+                            Total steps: 69120
+                       Steps per second: 6022
+                        Collection time: 0.288s
+                          Learning time: 0.137s
+                        Mean value loss: 57.7859
+                    Mean surrogate loss: -0.0076
+                      Mean entropy loss: -11.4325
+                            Mean reward: 241.98
+                    Mean episode length: 149.96
+                          Learning rate: 1e-05
+                        Mean policy std: 1.01
+                Mean episode box_target: 0.0005
+               Mean episode gripper_box: 0.2541
+        Mean episode no_floor_collision: 0.7957
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.5489
+--------------------------------------------------------------------------------
+                         Iteration time: 0.43s
+                           Time elapsed: 0:00:16
+                                    ETA: 0:00:44
+
+################################################################################
+                           Learning iteration 27/101
+
+                            Total steps: 71680
+                       Steps per second: 5515
+                        Collection time: 0.327s
+                          Learning time: 0.137s
+                        Mean value loss: 197.8120
+                    Mean surrogate loss: -0.0091
+                      Mean entropy loss: -11.4351
+                            Mean reward: 241.88
+                    Mean episode length: 149.05
+                          Learning rate: 0.0002563
+                        Mean policy std: 1.011
+                Mean episode box_target: 0.0010
+               Mean episode gripper_box: 0.3741
+        Mean episode no_floor_collision: 0.7207
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.4091
+--------------------------------------------------------------------------------
+                         Iteration time: 0.46s
+                           Time elapsed: 0:00:16
+                                    ETA: 0:00:43
+
+################################################################################
+                           Learning iteration 28/101
+
+                            Total steps: 74240
+                       Steps per second: 4928
+                        Collection time: 0.355s
+                          Learning time: 0.164s
+                        Mean value loss: 214.2523
+                    Mean surrogate loss: -0.0131
+                      Mean entropy loss: -11.4417
+                            Mean reward: 240.79
+                    Mean episode length: 149.05
+                          Learning rate: 1e-05
+                        Mean policy std: 1.011
+                Mean episode box_target: 0.0009
+               Mean episode gripper_box: 0.4395
+        Mean episode no_floor_collision: 0.4383
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2662
+--------------------------------------------------------------------------------
+                         Iteration time: 0.52s
+                           Time elapsed: 0:00:17
+                                    ETA: 0:00:42
+
+################################################################################
+                           Learning iteration 29/101
+
+                            Total steps: 76800
+                       Steps per second: 4942
+                        Collection time: 0.365s
+                          Learning time: 0.153s
+                        Mean value loss: 229.7750
+                    Mean surrogate loss: -0.0139
+                      Mean entropy loss: -11.4395
+                            Mean reward: 259.05
+                    Mean episode length: 149.09
+                          Learning rate: 1e-05
+                        Mean policy std: 1.011
+                Mean episode box_target: 0.0007
+               Mean episode gripper_box: 0.4693
+        Mean episode no_floor_collision: 0.2355
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.1543
+--------------------------------------------------------------------------------
+                         Iteration time: 0.52s
+                           Time elapsed: 0:00:17
+                                    ETA: 0:00:42
+
+################################################################################
+                           Learning iteration 30/101
+
+                            Total steps: 79360
+                       Steps per second: 5415
+                        Collection time: 0.316s
+                          Learning time: 0.157s
+                        Mean value loss: 110.8041
+                    Mean surrogate loss: -0.0088
+                      Mean entropy loss: -11.4382
+                            Mean reward: 259.05
+                    Mean episode length: 149.09
+                          Learning rate: 0.0001139
+                        Mean policy std: 1.011
+                Mean episode box_target: 0.0020
+               Mean episode gripper_box: 0.2563
+        Mean episode no_floor_collision: 0.9379
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.6134
+--------------------------------------------------------------------------------
+                         Iteration time: 0.47s
+                           Time elapsed: 0:00:18
+                                    ETA: 0:00:41
+
+################################################################################
+                           Learning iteration 31/101
+
+                            Total steps: 81920
+                       Steps per second: 4989
+                        Collection time: 0.358s
+                          Learning time: 0.155s
+                        Mean value loss: 166.9631
+                    Mean surrogate loss: -0.0094
+                      Mean entropy loss: -11.4403
+                            Mean reward: 260.17
+                    Mean episode length: 149.09
+                          Learning rate: 3.375e-05
+                        Mean policy std: 1.011
+                Mean episode box_target: 0.0009
+               Mean episode gripper_box: 0.3995
+        Mean episode no_floor_collision: 0.6238
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.3498
+--------------------------------------------------------------------------------
+                         Iteration time: 0.51s
+                           Time elapsed: 0:00:18
+                                    ETA: 0:00:40
+
+################################################################################
+                           Learning iteration 32/101
+
+                            Total steps: 84480
+                       Steps per second: 4969
+                        Collection time: 0.362s
+                          Learning time: 0.154s
+                        Mean value loss: 214.7225
+                    Mean surrogate loss: -0.0140
+                      Mean entropy loss: -11.4434
+                            Mean reward: 258.72
+                    Mean episode length: 148.74
+                          Learning rate: 1e-05
+                        Mean policy std: 1.012
+                Mean episode box_target: 0.0007
+               Mean episode gripper_box: 0.4811
+        Mean episode no_floor_collision: 0.2082
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.2084
+--------------------------------------------------------------------------------
+                         Iteration time: 0.52s
+                           Time elapsed: 0:00:19
+                                    ETA: 0:00:39
+
+################################################################################
+                           Learning iteration 33/101
+
+                            Total steps: 87040
+                       Steps per second: 5086
+                        Collection time: 0.348s
+                          Learning time: 0.155s
+                        Mean value loss: 117.4007
+                    Mean surrogate loss: -0.0113
+                      Mean entropy loss: -11.4473
+                            Mean reward: 271.63
+                    Mean episode length: 148.72
+                          Learning rate: 0.0001709
+                        Mean policy std: 1.012
+                Mean episode box_target: 0.0010
+               Mean episode gripper_box: 0.3797
+        Mean episode no_floor_collision: 0.3492
+             Mean episode out_of_bounds: 0.0008
+         Mean episode robot_target_qpos: 0.2970
+--------------------------------------------------------------------------------
+                         Iteration time: 0.50s
+                           Time elapsed: 0:00:19
+                                    ETA: 0:00:39
+
+################################################################################
+                           Learning iteration 34/101
+
+                            Total steps: 89600
+                       Steps per second: 5159
+                        Collection time: 0.344s
+                          Learning time: 0.152s
+                        Mean value loss: 180.6509
+                    Mean surrogate loss: -0.0084
+                      Mean entropy loss: -11.4536
+                            Mean reward: 271.63
+                    Mean episode length: 148.72
+                          Learning rate: 1e-05
+                        Mean policy std: 1.013
+                Mean episode box_target: 0.0024
+               Mean episode gripper_box: 0.3841
+        Mean episode no_floor_collision: 0.7770
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.4874
+--------------------------------------------------------------------------------
+                         Iteration time: 0.50s
+                           Time elapsed: 0:00:20
+                                    ETA: 0:00:38
+
+################################################################################
+                           Learning iteration 35/101
+
+                            Total steps: 92160
+                       Steps per second: 4724
+                        Collection time: 0.369s
+                          Learning time: 0.173s
+                        Mean value loss: 233.0889
+                    Mean surrogate loss: -0.0105
+                      Mean entropy loss: -11.4562
+                            Mean reward: 271.65
+                    Mean episode length: 148.72
+                          Learning rate: 1e-05
+                        Mean policy std: 1.013
+                Mean episode box_target: 0.0026
+               Mean episode gripper_box: 0.5138
+        Mean episode no_floor_collision: 0.2070
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2560
+--------------------------------------------------------------------------------
+                         Iteration time: 0.54s
+                           Time elapsed: 0:00:20
+                                    ETA: 0:00:37
+
+################################################################################
+                           Learning iteration 36/101
+
+                            Total steps: 94720
+                       Steps per second: 4964
+                        Collection time: 0.366s
+                          Learning time: 0.149s
+                        Mean value loss: 227.3185
+                    Mean surrogate loss: -0.0087
+                      Mean entropy loss: -11.4592
+                            Mean reward: 270.81
+                    Mean episode length: 147.28
+                          Learning rate: 1e-05
+                        Mean policy std: 1.014
+                Mean episode box_target: 0.0027
+               Mean episode gripper_box: 0.5214
+        Mean episode no_floor_collision: 0.1172
+             Mean episode out_of_bounds: 0.0008
+         Mean episode robot_target_qpos: 0.1342
+--------------------------------------------------------------------------------
+                         Iteration time: 0.52s
+                           Time elapsed: 0:00:21
+                                    ETA: 0:00:36
+
+################################################################################
+                           Learning iteration 37/101
+
+                            Total steps: 97280
+                       Steps per second: 5380
+                        Collection time: 0.331s
+                          Learning time: 0.145s
+                        Mean value loss: 67.3072
+                    Mean surrogate loss: -0.0090
+                      Mean entropy loss: -11.4634
+                            Mean reward: 285.86
+                    Mean episode length: 148.56
+                          Learning rate: 3.375e-05
+                        Mean policy std: 1.014
+                Mean episode box_target: 0.0029
+               Mean episode gripper_box: 0.3268
+        Mean episode no_floor_collision: 0.5602
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.4088
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:21
+                                    ETA: 0:00:36
+
+################################################################################
+                           Learning iteration 38/101
+
+                            Total steps: 99840
+                       Steps per second: 5321
+                        Collection time: 0.346s
+                          Learning time: 0.135s
+                        Mean value loss: 178.6200
+                    Mean surrogate loss: -0.0095
+                      Mean entropy loss: -11.4661
+                            Mean reward: 285.86
+                    Mean episode length: 148.56
+                          Learning rate: 1e-05
+                        Mean policy std: 1.015
+                Mean episode box_target: 0.0024
+               Mean episode gripper_box: 0.4424
+        Mean episode no_floor_collision: 0.5066
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.3943
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:22
+                                    ETA: 0:00:35
+
+################################################################################
+                           Learning iteration 39/101
+
+                            Total steps: 102400
+                       Steps per second: 5309
+                        Collection time: 0.350s
+                          Learning time: 0.132s
+                        Mean value loss: 237.7545
+                    Mean surrogate loss: -0.0092
+                      Mean entropy loss: -11.4683
+                            Mean reward: 284.80
+                    Mean episode length: 147.67
+                          Learning rate: 1e-05
+                        Mean policy std: 1.015
+                Mean episode box_target: 0.0022
+               Mean episode gripper_box: 0.5389
+        Mean episode no_floor_collision: 0.1516
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.2190
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:22
+                                    ETA: 0:00:34
+
+################################################################################
+                           Learning iteration 40/101
+
+                            Total steps: 104960
+                       Steps per second: 5315
+                        Collection time: 0.351s
+                          Learning time: 0.131s
+                        Mean value loss: 159.3760
+                    Mean surrogate loss: -0.0110
+                      Mean entropy loss: -11.4705
+                            Mean reward: 286.65
+                    Mean episode length: 147.67
+                          Learning rate: 1e-05
+                        Mean policy std: 1.015
+                Mean episode box_target: 0.0020
+               Mean episode gripper_box: 0.4743
+        Mean episode no_floor_collision: 0.1473
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.1396
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:23
+                                    ETA: 0:00:34
+
+################################################################################
+                           Learning iteration 41/101
+
+                            Total steps: 107520
+                       Steps per second: 5631
+                        Collection time: 0.320s
+                          Learning time: 0.135s
+                        Mean value loss: 72.0957
+                    Mean surrogate loss: -0.0099
+                      Mean entropy loss: -11.4747
+                            Mean reward: 298.57
+                    Mean episode length: 149.11
+                          Learning rate: 0.0001139
+                        Mean policy std: 1.016
+                Mean episode box_target: 0.0035
+               Mean episode gripper_box: 0.3184
+        Mean episode no_floor_collision: 0.7352
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.4903
+--------------------------------------------------------------------------------
+                         Iteration time: 0.45s
+                           Time elapsed: 0:00:23
+                                    ETA: 0:00:33
+
+################################################################################
+                           Learning iteration 42/101
+
+                            Total steps: 110080
+                       Steps per second: 5142
+                        Collection time: 0.348s
+                          Learning time: 0.150s
+                        Mean value loss: 159.9577
+                    Mean surrogate loss: -0.0133
+                      Mean entropy loss: -11.4774
+                            Mean reward: 297.36
+                    Mean episode length: 149.11
+                          Learning rate: 3.375e-05
+                        Mean policy std: 1.016
+                Mean episode box_target: 0.0032
+               Mean episode gripper_box: 0.4804
+        Mean episode no_floor_collision: 0.4184
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2997
+--------------------------------------------------------------------------------
+                         Iteration time: 0.50s
+                           Time elapsed: 0:00:24
+                                    ETA: 0:00:32
+
+################################################################################
+                           Learning iteration 43/101
+
+                            Total steps: 112640
+                       Steps per second: 4882
+                        Collection time: 0.372s
+                          Learning time: 0.153s
+                        Mean value loss: 173.8599
+                    Mean surrogate loss: -0.0112
+                      Mean entropy loss: -11.4772
+                            Mean reward: 294.70
+                    Mean episode length: 148.32
+                          Learning rate: 1e-05
+                        Mean policy std: 1.016
+                Mean episode box_target: 0.0033
+               Mean episode gripper_box: 0.4992
+        Mean episode no_floor_collision: 0.1066
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1535
+--------------------------------------------------------------------------------
+                         Iteration time: 0.52s
+                           Time elapsed: 0:00:24
+                                    ETA: 0:00:32
+
+################################################################################
+                           Learning iteration 44/101
+
+                            Total steps: 115200
+                       Steps per second: 4907
+                        Collection time: 0.372s
+                          Learning time: 0.150s
+                        Mean value loss: 149.0592
+                    Mean surrogate loss: -0.0119
+                      Mean entropy loss: -11.4788
+                            Mean reward: 291.77
+                    Mean episode length: 149.21
+                          Learning rate: 1e-05
+                        Mean policy std: 1.016
+                Mean episode box_target: 0.0033
+               Mean episode gripper_box: 0.4598
+        Mean episode no_floor_collision: 0.1645
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.1058
+--------------------------------------------------------------------------------
+                         Iteration time: 0.52s
+                           Time elapsed: 0:00:25
+                                    ETA: 0:00:31
+
+################################################################################
+                           Learning iteration 45/101
+
+                            Total steps: 117760
+                       Steps per second: 5409
+                        Collection time: 0.337s
+                          Learning time: 0.136s
+                        Mean value loss: 107.6346
+                    Mean surrogate loss: -0.0071
+                      Mean entropy loss: -11.4816
+                            Mean reward: 291.77
+                    Mean episode length: 149.21
+                          Learning rate: 0.0002563
+                        Mean policy std: 1.017
+                Mean episode box_target: 0.0043
+               Mean episode gripper_box: 0.3358
+        Mean episode no_floor_collision: 0.8266
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.5347
+--------------------------------------------------------------------------------
+                         Iteration time: 0.47s
+                           Time elapsed: 0:00:25
+                                    ETA: 0:00:30
+
+################################################################################
+                           Learning iteration 46/101
+
+                            Total steps: 120320
+                       Steps per second: 5114
+                        Collection time: 0.346s
+                          Learning time: 0.155s
+                        Mean value loss: 180.1097
+                    Mean surrogate loss: -0.0099
+                      Mean entropy loss: -11.4872
+                            Mean reward: 290.94
+                    Mean episode length: 149.21
+                          Learning rate: 1e-05
+                        Mean policy std: 1.017
+                Mean episode box_target: 0.0038
+               Mean episode gripper_box: 0.5181
+        Mean episode no_floor_collision: 0.2441
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2111
+--------------------------------------------------------------------------------
+                         Iteration time: 0.50s
+                           Time elapsed: 0:00:26
+                                    ETA: 0:00:30
+
+################################################################################
+                           Learning iteration 47/101
+
+                            Total steps: 122880
+                       Steps per second: 5191
+                        Collection time: 0.354s
+                          Learning time: 0.139s
+                        Mean value loss: 128.0834
+                    Mean surrogate loss: -0.0122
+                      Mean entropy loss: -11.4899
+                            Mean reward: 289.00
+                    Mean episode length: 148.61
+                          Learning rate: 0.0001139
+                        Mean policy std: 1.018
+                Mean episode box_target: 0.0032
+               Mean episode gripper_box: 0.4485
+        Mean episode no_floor_collision: 0.1531
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1125
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:26
+                                    ETA: 0:00:29
+
+################################################################################
+                           Learning iteration 48/101
+
+                            Total steps: 125440
+                       Steps per second: 5508
+                        Collection time: 0.333s
+                          Learning time: 0.132s
+                        Mean value loss: 58.2697
+                    Mean surrogate loss: -0.0147
+                      Mean entropy loss: -11.5009
+                            Mean reward: 288.28
+                    Mean episode length: 149.40
+                          Learning rate: 0.0002563
+                        Mean policy std: 1.02
+                Mean episode box_target: 0.0040
+               Mean episode gripper_box: 0.3286
+        Mean episode no_floor_collision: 0.3539
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2523
+--------------------------------------------------------------------------------
+                         Iteration time: 0.46s
+                           Time elapsed: 0:00:27
+                                    ETA: 0:00:28
+
+################################################################################
+                           Learning iteration 49/101
+
+                            Total steps: 128000
+                       Steps per second: 5351
+                        Collection time: 0.340s
+                          Learning time: 0.139s
+                        Mean value loss: 159.7193
+                    Mean surrogate loss: -0.0097
+                      Mean entropy loss: -11.5110
+                            Mean reward: 288.28
+                    Mean episode length: 149.40
+                          Learning rate: 1e-05
+                        Mean policy std: 1.02
+                Mean episode box_target: 0.0053
+               Mean episode gripper_box: 0.4469
+        Mean episode no_floor_collision: 0.7137
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.4106
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:27
+                                    ETA: 0:00:28
+
+################################################################################
+                           Learning iteration 50/101
+
+                            Total steps: 130560
+                       Steps per second: 5043
+                        Collection time: 0.364s
+                          Learning time: 0.143s
+                        Mean value loss: 133.5180
+                    Mean surrogate loss: -0.0127
+                      Mean entropy loss: -11.5141
+                            Mean reward: 283.38
+                    Mean episode length: 147.28
+                          Learning rate: 1e-05
+                        Mean policy std: 1.021
+                Mean episode box_target: 0.0044
+               Mean episode gripper_box: 0.4816
+        Mean episode no_floor_collision: 0.2273
+             Mean episode out_of_bounds: 0.0012
+         Mean episode robot_target_qpos: 0.1827
+--------------------------------------------------------------------------------
+                         Iteration time: 0.51s
+                           Time elapsed: 0:00:28
+                                    ETA: 0:00:27
+
+################################################################################
+                           Learning iteration 51/101
+
+                            Total steps: 133120
+                       Steps per second: 4970
+                        Collection time: 0.361s
+                          Learning time: 0.154s
+                        Mean value loss: 100.3815
+                    Mean surrogate loss: -0.0091
+                      Mean entropy loss: -11.5184
+                            Mean reward: 281.09
+                    Mean episode length: 147.28
+                          Learning rate: 0.0001709
+                        Mean policy std: 1.022
+                Mean episode box_target: 0.0038
+               Mean episode gripper_box: 0.4149
+        Mean episode no_floor_collision: 0.2164
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.1070
+--------------------------------------------------------------------------------
+                         Iteration time: 0.52s
+                           Time elapsed: 0:00:28
+                                    ETA: 0:00:27
+
+################################################################################
+                           Learning iteration 52/101
+
+                            Total steps: 135680
+                       Steps per second: 5016
+                        Collection time: 0.354s
+                          Learning time: 0.156s
+                        Mean value loss: 54.1782
+                    Mean surrogate loss: -0.0125
+                      Mean entropy loss: -11.5229
+                            Mean reward: 278.50
+                    Mean episode length: 147.88
+                          Learning rate: 0.0001139
+                        Mean policy std: 1.022
+                Mean episode box_target: 0.0055
+               Mean episode gripper_box: 0.3109
+        Mean episode no_floor_collision: 0.6113
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.3528
+--------------------------------------------------------------------------------
+                         Iteration time: 0.51s
+                           Time elapsed: 0:00:29
+                                    ETA: 0:00:26
+
+################################################################################
+                           Learning iteration 53/101
+
+                            Total steps: 138240
+                       Steps per second: 4669
+                        Collection time: 0.394s
+                          Learning time: 0.154s
+                        Mean value loss: 152.5660
+                    Mean surrogate loss: -0.0103
+                      Mean entropy loss: -11.5192
+                            Mean reward: 276.83
+                    Mean episode length: 146.83
+                          Learning rate: 1e-05
+                        Mean policy std: 1.021
+                Mean episode box_target: 0.0050
+               Mean episode gripper_box: 0.4829
+        Mean episode no_floor_collision: 0.5887
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.2949
+--------------------------------------------------------------------------------
+                         Iteration time: 0.55s
+                           Time elapsed: 0:00:29
+                                    ETA: 0:00:25
+
+################################################################################
+                           Learning iteration 54/101
+
+                            Total steps: 140800
+                       Steps per second: 4495
+                        Collection time: 0.402s
+                          Learning time: 0.167s
+                        Mean value loss: 103.3899
+                    Mean surrogate loss: -0.0096
+                      Mean entropy loss: -11.5176
+                            Mean reward: 275.00
+                    Mean episode length: 146.31
+                          Learning rate: 0.0001709
+                        Mean policy std: 1.021
+                Mean episode box_target: 0.0033
+               Mean episode gripper_box: 0.4293
+        Mean episode no_floor_collision: 0.2672
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1469
+--------------------------------------------------------------------------------
+                         Iteration time: 0.57s
+                           Time elapsed: 0:00:30
+                                    ETA: 0:00:25
+
+################################################################################
+                           Learning iteration 55/101
+
+                            Total steps: 143360
+                       Steps per second: 4803
+                        Collection time: 0.371s
+                          Learning time: 0.161s
+                        Mean value loss: 67.6188
+                    Mean surrogate loss: -0.0106
+                      Mean entropy loss: -11.5180
+                            Mean reward: 274.00
+                    Mean episode length: 146.31
+                          Learning rate: 0.0002563
+                        Mean policy std: 1.022
+                Mean episode box_target: 0.0033
+               Mean episode gripper_box: 0.3634
+        Mean episode no_floor_collision: 0.3191
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.0857
+--------------------------------------------------------------------------------
+                         Iteration time: 0.53s
+                           Time elapsed: 0:00:30
+                                    ETA: 0:00:24
+
+################################################################################
+                           Learning iteration 56/101
+
+                            Total steps: 145920
+                       Steps per second: 5197
+                        Collection time: 0.349s
+                          Learning time: 0.144s
+                        Mean value loss: 86.0467
+                    Mean surrogate loss: -0.0081
+                      Mean entropy loss: -11.5224
+                            Mean reward: 268.58
+                    Mean episode length: 147.53
+                          Learning rate: 1e-05
+                        Mean policy std: 1.022
+                Mean episode box_target: 0.0069
+               Mean episode gripper_box: 0.3395
+        Mean episode no_floor_collision: 0.7605
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.4022
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:31
+                                    ETA: 0:00:24
+
+################################################################################
+                           Learning iteration 57/101
+
+                            Total steps: 148480
+                       Steps per second: 5298
+                        Collection time: 0.346s
+                          Learning time: 0.137s
+                        Mean value loss: 126.3306
+                    Mean surrogate loss: -0.0117
+                      Mean entropy loss: -11.5228
+                            Mean reward: 267.00
+                    Mean episode length: 146.64
+                          Learning rate: 1e-05
+                        Mean policy std: 1.022
+                Mean episode box_target: 0.0053
+               Mean episode gripper_box: 0.4681
+        Mean episode no_floor_collision: 0.4539
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.2003
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:31
+                                    ETA: 0:00:23
+
+################################################################################
+                           Learning iteration 58/101
+
+                            Total steps: 151040
+                       Steps per second: 5264
+                        Collection time: 0.350s
+                          Learning time: 0.136s
+                        Mean value loss: 67.9172
+                    Mean surrogate loss: -0.0087
+                      Mean entropy loss: -11.5251
+                            Mean reward: 265.39
+                    Mean episode length: 146.24
+                          Learning rate: 0.0001709
+                        Mean policy std: 1.022
+                Mean episode box_target: 0.0030
+               Mean episode gripper_box: 0.3738
+        Mean episode no_floor_collision: 0.2762
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1097
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:32
+                                    ETA: 0:00:23
+
+################################################################################
+                           Learning iteration 59/101
+
+                            Total steps: 153600
+                       Steps per second: 5409
+                        Collection time: 0.340s
+                          Learning time: 0.133s
+                        Mean value loss: 44.9231
+                    Mean surrogate loss: -0.0141
+                      Mean entropy loss: -11.5307
+                            Mean reward: 253.66
+                    Mean episode length: 148.46
+                          Learning rate: 1e-05
+                        Mean policy std: 1.023
+                Mean episode box_target: 0.0035
+               Mean episode gripper_box: 0.2915
+        Mean episode no_floor_collision: 0.4523
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.0851
+--------------------------------------------------------------------------------
+                         Iteration time: 0.47s
+                           Time elapsed: 0:00:32
+                                    ETA: 0:00:22
+
+################################################################################
+                           Learning iteration 60/101
+
+                            Total steps: 156160
+                       Steps per second: 5295
+                        Collection time: 0.345s
+                          Learning time: 0.138s
+                        Mean value loss: 106.7548
+                    Mean surrogate loss: -0.0129
+                      Mean entropy loss: -11.5305
+                            Mean reward: 253.66
+                    Mean episode length: 148.46
+                          Learning rate: 0.0001139
+                        Mean policy std: 1.023
+                Mean episode box_target: 0.0091
+               Mean episode gripper_box: 0.3784
+        Mean episode no_floor_collision: 0.8355
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.4455
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:33
+                                    ETA: 0:00:21
+
+################################################################################
+                           Learning iteration 61/101
+
+                            Total steps: 158720
+                       Steps per second: 5244
+                        Collection time: 0.351s
+                          Learning time: 0.137s
+                        Mean value loss: 108.4219
+                    Mean surrogate loss: -0.0096
+                      Mean entropy loss: -11.5291
+                            Mean reward: 251.18
+                    Mean episode length: 147.46
+                          Learning rate: 1e-05
+                        Mean policy std: 1.023
+                Mean episode box_target: 0.0098
+               Mean episode gripper_box: 0.4525
+        Mean episode no_floor_collision: 0.4617
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1906
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:33
+                                    ETA: 0:00:21
+
+################################################################################
+                           Learning iteration 62/101
+
+                            Total steps: 161280
+                       Steps per second: 5372
+                        Collection time: 0.342s
+                          Learning time: 0.134s
+                        Mean value loss: 54.9988
+                    Mean surrogate loss: -0.0105
+                      Mean entropy loss: -11.5312
+                            Mean reward: 250.17
+                    Mean episode length: 147.46
+                          Learning rate: 0.0001139
+                        Mean policy std: 1.023
+                Mean episode box_target: 0.0075
+               Mean episode gripper_box: 0.3493
+        Mean episode no_floor_collision: 0.3949
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.1222
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:34
+                                    ETA: 0:00:20
+
+################################################################################
+                           Learning iteration 63/101
+
+                            Total steps: 163840
+                       Steps per second: 5394
+                        Collection time: 0.336s
+                          Learning time: 0.139s
+                        Mean value loss: 34.6854
+                    Mean surrogate loss: -0.0122
+                      Mean entropy loss: -11.5322
+                            Mean reward: 258.83
+                    Mean episode length: 149.00
+                          Learning rate: 0.0001139
+                        Mean policy std: 1.023
+                Mean episode box_target: 0.0082
+               Mean episode gripper_box: 0.2587
+        Mean episode no_floor_collision: 0.5945
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2361
+--------------------------------------------------------------------------------
+                         Iteration time: 0.47s
+                           Time elapsed: 0:00:34
+                                    ETA: 0:00:20
+
+################################################################################
+                           Learning iteration 64/101
+
+                            Total steps: 166400
+                       Steps per second: 5399
+                        Collection time: 0.338s
+                          Learning time: 0.136s
+                        Mean value loss: 127.7746
+                    Mean surrogate loss: -0.0128
+                      Mean entropy loss: -11.5323
+                            Mean reward: 253.82
+                    Mean episode length: 146.67
+                          Learning rate: 1e-05
+                        Mean policy std: 1.023
+                Mean episode box_target: 0.0094
+               Mean episode gripper_box: 0.4549
+        Mean episode no_floor_collision: 0.6715
+             Mean episode out_of_bounds: 0.0008
+         Mean episode robot_target_qpos: 0.3314
+--------------------------------------------------------------------------------
+                         Iteration time: 0.47s
+                           Time elapsed: 0:00:35
+                                    ETA: 0:00:19
+
+################################################################################
+                           Learning iteration 65/101
+
+                            Total steps: 168960
+                       Steps per second: 5165
+                        Collection time: 0.362s
+                          Learning time: 0.133s
+                        Mean value loss: 136.7619
+                    Mean surrogate loss: -0.0129
+                      Mean entropy loss: -11.5332
+                            Mean reward: 249.09
+                    Mean episode length: 143.98
+                          Learning rate: 1e-05
+                        Mean policy std: 1.023
+                Mean episode box_target: 0.0073
+               Mean episode gripper_box: 0.4595
+        Mean episode no_floor_collision: 0.3523
+             Mean episode out_of_bounds: 0.0016
+         Mean episode robot_target_qpos: 0.1987
+--------------------------------------------------------------------------------
+                         Iteration time: 0.50s
+                           Time elapsed: 0:00:35
+                                    ETA: 0:00:18
+
+################################################################################
+                           Learning iteration 66/101
+
+                            Total steps: 171520
+                       Steps per second: 5371
+                        Collection time: 0.343s
+                          Learning time: 0.133s
+                        Mean value loss: 73.0887
+                    Mean surrogate loss: -0.0107
+                      Mean entropy loss: -11.5353
+                            Mean reward: 253.11
+                    Mean episode length: 143.62
+                          Learning rate: 1e-05
+                        Mean policy std: 1.023
+                Mean episode box_target: 0.0046
+               Mean episode gripper_box: 0.3859
+        Mean episode no_floor_collision: 0.3672
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1507
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:36
+                                    ETA: 0:00:18
+
+################################################################################
+                           Learning iteration 67/101
+
+                            Total steps: 174080
+                       Steps per second: 5394
+                        Collection time: 0.339s
+                          Learning time: 0.135s
+                        Mean value loss: 56.6659
+                    Mean surrogate loss: -0.0104
+                      Mean entropy loss: -11.5370
+                            Mean reward: 263.19
+                    Mean episode length: 144.62
+                          Learning rate: 5.063e-05
+                        Mean policy std: 1.024
+                Mean episode box_target: 0.0071
+               Mean episode gripper_box: 0.3460
+        Mean episode no_floor_collision: 0.5754
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.3040
+--------------------------------------------------------------------------------
+                         Iteration time: 0.47s
+                           Time elapsed: 0:00:36
+                                    ETA: 0:00:17
+
+################################################################################
+                           Learning iteration 68/101
+
+                            Total steps: 176640
+                       Steps per second: 5247
+                        Collection time: 0.349s
+                          Learning time: 0.139s
+                        Mean value loss: 108.1217
+                    Mean surrogate loss: -0.0124
+                      Mean entropy loss: -11.5385
+                            Mean reward: 263.15
+                    Mean episode length: 143.67
+                          Learning rate: 1e-05
+                        Mean policy std: 1.024
+                Mean episode box_target: 0.0081
+               Mean episode gripper_box: 0.4772
+        Mean episode no_floor_collision: 0.4969
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.2388
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:37
+                                    ETA: 0:00:17
+
+################################################################################
+                           Learning iteration 69/101
+
+                            Total steps: 179200
+                       Steps per second: 5299
+                        Collection time: 0.346s
+                          Learning time: 0.137s
+                        Mean value loss: 88.8775
+                    Mean surrogate loss: -0.0127
+                      Mean entropy loss: -11.5396
+                            Mean reward: 264.79
+                    Mean episode length: 142.30
+                          Learning rate: 1e-05
+                        Mean policy std: 1.024
+                Mean episode box_target: 0.0086
+               Mean episode gripper_box: 0.4185
+        Mean episode no_floor_collision: 0.3336
+             Mean episode out_of_bounds: 0.0008
+         Mean episode robot_target_qpos: 0.1818
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:37
+                                    ETA: 0:00:16
+
+################################################################################
+                           Learning iteration 70/101
+
+                            Total steps: 181760
+                       Steps per second: 5232
+                        Collection time: 0.350s
+                          Learning time: 0.139s
+                        Mean value loss: 82.7524
+                    Mean surrogate loss: -0.0098
+                      Mean entropy loss: -11.5412
+                            Mean reward: 264.57
+                    Mean episode length: 142.30
+                          Learning rate: 1e-05
+                        Mean policy std: 1.024
+                Mean episode box_target: 0.0090
+               Mean episode gripper_box: 0.3862
+        Mean episode no_floor_collision: 0.3418
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.1504
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:38
+                                    ETA: 0:00:16
+
+################################################################################
+                           Learning iteration 71/101
+
+                            Total steps: 184320
+                       Steps per second: 5375
+                        Collection time: 0.341s
+                          Learning time: 0.135s
+                        Mean value loss: 74.6911
+                    Mean surrogate loss: -0.0090
+                      Mean entropy loss: -11.5429
+                            Mean reward: 276.36
+                    Mean episode length: 146.98
+                          Learning rate: 1e-05
+                        Mean policy std: 1.024
+                Mean episode box_target: 0.0101
+               Mean episode gripper_box: 0.3700
+        Mean episode no_floor_collision: 0.6641
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.3565
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:38
+                                    ETA: 0:00:15
+
+################################################################################
+                           Learning iteration 72/101
+
+                            Total steps: 186880
+                       Steps per second: 5210
+                        Collection time: 0.357s
+                          Learning time: 0.135s
+                        Mean value loss: 105.3195
+                    Mean surrogate loss: -0.0096
+                      Mean entropy loss: -11.5432
+                            Mean reward: 277.36
+                    Mean episode length: 145.94
+                          Learning rate: 1e-05
+                        Mean policy std: 1.024
+                Mean episode box_target: 0.0070
+               Mean episode gripper_box: 0.4804
+        Mean episode no_floor_collision: 0.3871
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.2288
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:39
+                                    ETA: 0:00:14
+
+################################################################################
+                           Learning iteration 73/101
+
+                            Total steps: 189440
+                       Steps per second: 4666
+                        Collection time: 0.379s
+                          Learning time: 0.169s
+                        Mean value loss: 83.9947
+                    Mean surrogate loss: -0.0108
+                      Mean entropy loss: -11.5437
+                            Mean reward: 278.92
+                    Mean episode length: 145.42
+                          Learning rate: 1e-05
+                        Mean policy std: 1.024
+                Mean episode box_target: 0.0061
+               Mean episode gripper_box: 0.4167
+        Mean episode no_floor_collision: 0.3766
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1943
+--------------------------------------------------------------------------------
+                         Iteration time: 0.55s
+                           Time elapsed: 0:00:39
+                                    ETA: 0:00:14
+
+################################################################################
+                           Learning iteration 74/101
+
+                            Total steps: 192000
+                       Steps per second: 4755
+                        Collection time: 0.390s
+                          Learning time: 0.148s
+                        Mean value loss: 72.5071
+                    Mean surrogate loss: -0.0077
+                      Mean entropy loss: -11.5441
+                            Mean reward: 279.72
+                    Mean episode length: 147.39
+                          Learning rate: 1e-05
+                        Mean policy std: 1.024
+                Mean episode box_target: 0.0066
+               Mean episode gripper_box: 0.3743
+        Mean episode no_floor_collision: 0.4281
+             Mean episode out_of_bounds: 0.0008
+         Mean episode robot_target_qpos: 0.1328
+--------------------------------------------------------------------------------
+                         Iteration time: 0.54s
+                           Time elapsed: 0:00:40
+                                    ETA: 0:00:13
+
+################################################################################
+                           Learning iteration 75/101
+
+                            Total steps: 194560
+                       Steps per second: 4830
+                        Collection time: 0.367s
+                          Learning time: 0.163s
+                        Mean value loss: 80.2311
+                    Mean surrogate loss: -0.0115
+                      Mean entropy loss: -11.5447
+                            Mean reward: 279.42
+                    Mean episode length: 147.39
+                          Learning rate: 3.375e-05
+                        Mean policy std: 1.025
+                Mean episode box_target: 0.0111
+               Mean episode gripper_box: 0.4050
+        Mean episode no_floor_collision: 0.6324
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.3540
+--------------------------------------------------------------------------------
+                         Iteration time: 0.53s
+                           Time elapsed: 0:00:40
+                                    ETA: 0:00:13
+
+################################################################################
+                           Learning iteration 76/101
+
+                            Total steps: 197120
+                       Steps per second: 5017
+                        Collection time: 0.369s
+                          Learning time: 0.141s
+                        Mean value loss: 86.7150
+                    Mean surrogate loss: -0.0106
+                      Mean entropy loss: -11.5461
+                            Mean reward: 279.38
+                    Mean episode length: 146.66
+                          Learning rate: 1e-05
+                        Mean policy std: 1.025
+                Mean episode box_target: 0.0105
+               Mean episode gripper_box: 0.4584
+        Mean episode no_floor_collision: 0.3828
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1874
+--------------------------------------------------------------------------------
+                         Iteration time: 0.51s
+                           Time elapsed: 0:00:41
+                                    ETA: 0:00:12
+
+################################################################################
+                           Learning iteration 77/101
+
+                            Total steps: 199680
+                       Steps per second: 5252
+                        Collection time: 0.350s
+                          Learning time: 0.138s
+                        Mean value loss: 79.2877
+                    Mean surrogate loss: -0.0130
+                      Mean entropy loss: -11.5476
+                            Mean reward: 280.63
+                    Mean episode length: 146.05
+                          Learning rate: 7.594e-05
+                        Mean policy std: 1.025
+                Mean episode box_target: 0.0081
+               Mean episode gripper_box: 0.4040
+        Mean episode no_floor_collision: 0.4230
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1783
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:41
+                                    ETA: 0:00:12
+
+################################################################################
+                           Learning iteration 78/101
+
+                            Total steps: 202240
+                       Steps per second: 5246
+                        Collection time: 0.347s
+                          Learning time: 0.141s
+                        Mean value loss: 56.3039
+                    Mean surrogate loss: -0.0115
+                      Mean entropy loss: -11.5508
+                            Mean reward: 278.59
+                    Mean episode length: 148.66
+                          Learning rate: 1e-05
+                        Mean policy std: 1.025
+                Mean episode box_target: 0.0082
+               Mean episode gripper_box: 0.3510
+        Mean episode no_floor_collision: 0.4695
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2158
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:42
+                                    ETA: 0:00:11
+
+################################################################################
+                           Learning iteration 79/101
+
+                            Total steps: 204800
+                       Steps per second: 5141
+                        Collection time: 0.357s
+                          Learning time: 0.141s
+                        Mean value loss: 81.6739
+                    Mean surrogate loss: -0.0126
+                      Mean entropy loss: -11.5525
+                            Mean reward: 283.12
+                    Mean episode length: 148.66
+                          Learning rate: 1e-05
+                        Mean policy std: 1.026
+                Mean episode box_target: 0.0089
+               Mean episode gripper_box: 0.4631
+        Mean episode no_floor_collision: 0.5270
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2341
+--------------------------------------------------------------------------------
+                         Iteration time: 0.50s
+                           Time elapsed: 0:00:42
+                                    ETA: 0:00:11
+
+################################################################################
+                           Learning iteration 80/101
+
+                            Total steps: 207360
+                       Steps per second: 4862
+                        Collection time: 0.385s
+                          Learning time: 0.141s
+                        Mean value loss: 65.4718
+                    Mean surrogate loss: -0.0127
+                      Mean entropy loss: -11.5550
+                            Mean reward: 289.32
+                    Mean episode length: 148.66
+                          Learning rate: 0.0001139
+                        Mean policy std: 1.026
+                Mean episode box_target: 0.0085
+               Mean episode gripper_box: 0.4015
+        Mean episode no_floor_collision: 0.3930
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.1587
+--------------------------------------------------------------------------------
+                         Iteration time: 0.53s
+                           Time elapsed: 0:00:43
+                                    ETA: 0:00:10
+
+################################################################################
+                           Learning iteration 81/101
+
+                            Total steps: 209920
+                       Steps per second: 5176
+                        Collection time: 0.352s
+                          Learning time: 0.142s
+                        Mean value loss: 46.5628
+                    Mean surrogate loss: -0.0146
+                      Mean entropy loss: -11.5591
+                            Mean reward: 284.53
+                    Mean episode length: 147.68
+                          Learning rate: 0.0001709
+                        Mean policy std: 1.027
+                Mean episode box_target: 0.0071
+               Mean episode gripper_box: 0.2997
+        Mean episode no_floor_collision: 0.4973
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1411
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:43
+                                    ETA: 0:00:10
+
+################################################################################
+                           Learning iteration 82/101
+
+                            Total steps: 212480
+                       Steps per second: 5372
+                        Collection time: 0.342s
+                          Learning time: 0.134s
+                        Mean value loss: 47.2030
+                    Mean surrogate loss: -0.0138
+                      Mean entropy loss: -11.5624
+                            Mean reward: 267.71
+                    Mean episode length: 148.17
+                          Learning rate: 1e-05
+                        Mean policy std: 1.027
+                Mean episode box_target: 0.0083
+               Mean episode gripper_box: 0.3115
+        Mean episode no_floor_collision: 0.5961
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.2658
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:44
+                                    ETA: 0:00:09
+
+################################################################################
+                           Learning iteration 83/101
+
+                            Total steps: 215040
+                       Steps per second: 5296
+                        Collection time: 0.353s
+                          Learning time: 0.130s
+                        Mean value loss: 74.9762
+                    Mean surrogate loss: -0.0099
+                      Mean entropy loss: -11.5649
+                            Mean reward: 265.22
+                    Mean episode length: 148.17
+                          Learning rate: 1e-05
+                        Mean policy std: 1.027
+                Mean episode box_target: 0.0071
+               Mean episode gripper_box: 0.4462
+        Mean episode no_floor_collision: 0.4703
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2150
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:44
+                                    ETA: 0:00:09
+
+################################################################################
+                           Learning iteration 84/101
+
+                            Total steps: 217600
+                       Steps per second: 5319
+                        Collection time: 0.345s
+                          Learning time: 0.137s
+                        Mean value loss: 45.5917
+                    Mean surrogate loss: -0.0099
+                      Mean entropy loss: -11.5664
+                            Mean reward: 260.61
+                    Mean episode length: 146.59
+                          Learning rate: 1e-05
+                        Mean policy std: 1.027
+                Mean episode box_target: 0.0064
+               Mean episode gripper_box: 0.3691
+        Mean episode no_floor_collision: 0.4598
+             Mean episode out_of_bounds: 0.0008
+         Mean episode robot_target_qpos: 0.1755
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:45
+                                    ETA: 0:00:08
+
+################################################################################
+                           Learning iteration 85/101
+
+                            Total steps: 220160
+                       Steps per second: 5250
+                        Collection time: 0.350s
+                          Learning time: 0.137s
+                        Mean value loss: 58.2471
+                    Mean surrogate loss: -0.0104
+                      Mean entropy loss: -11.5679
+                            Mean reward: 256.23
+                    Mean episode length: 144.69
+                          Learning rate: 3.375e-05
+                        Mean policy std: 1.028
+                Mean episode box_target: 0.0054
+               Mean episode gripper_box: 0.3421
+        Mean episode no_floor_collision: 0.4668
+             Mean episode out_of_bounds: 0.0008
+         Mean episode robot_target_qpos: 0.1480
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:45
+                                    ETA: 0:00:07
+
+################################################################################
+                           Learning iteration 86/101
+
+                            Total steps: 222720
+                       Steps per second: 5251
+                        Collection time: 0.351s
+                          Learning time: 0.137s
+                        Mean value loss: 62.1182
+                    Mean surrogate loss: -0.0126
+                      Mean entropy loss: -11.5680
+                            Mean reward: 245.30
+                    Mean episode length: 144.76
+                          Learning rate: 1e-05
+                        Mean policy std: 1.028
+                Mean episode box_target: 0.0083
+               Mean episode gripper_box: 0.3735
+        Mean episode no_floor_collision: 0.5801
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.3123
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:46
+                                    ETA: 0:00:07
+
+################################################################################
+                           Learning iteration 87/101
+
+                            Total steps: 225280
+                       Steps per second: 5353
+                        Collection time: 0.348s
+                          Learning time: 0.130s
+                        Mean value loss: 95.6714
+                    Mean surrogate loss: -0.0145
+                      Mean entropy loss: -11.5694
+                            Mean reward: 242.14
+                    Mean episode length: 142.94
+                          Learning rate: 1e-05
+                        Mean policy std: 1.028
+                Mean episode box_target: 0.0091
+               Mean episode gripper_box: 0.4759
+        Mean episode no_floor_collision: 0.3426
+             Mean episode out_of_bounds: 0.0008
+         Mean episode robot_target_qpos: 0.2087
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:46
+                                    ETA: 0:00:06
+
+################################################################################
+                           Learning iteration 88/101
+
+                            Total steps: 227840
+                       Steps per second: 5201
+                        Collection time: 0.354s
+                          Learning time: 0.138s
+                        Mean value loss: 76.3226
+                    Mean surrogate loss: -0.0119
+                      Mean entropy loss: -11.5726
+                            Mean reward: 246.96
+                    Mean episode length: 142.27
+                          Learning rate: 5.063e-05
+                        Mean policy std: 1.028
+                Mean episode box_target: 0.0100
+               Mean episode gripper_box: 0.4337
+        Mean episode no_floor_collision: 0.3910
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1767
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:47
+                                    ETA: 0:00:06
+
+################################################################################
+                           Learning iteration 89/101
+
+                            Total steps: 230400
+                       Steps per second: 5103
+                        Collection time: 0.363s
+                          Learning time: 0.139s
+                        Mean value loss: 72.2210
+                    Mean surrogate loss: -0.0131
+                      Mean entropy loss: -11.5731
+                            Mean reward: 265.18
+                    Mean episode length: 145.74
+                          Learning rate: 3.375e-05
+                        Mean policy std: 1.028
+                Mean episode box_target: 0.0089
+               Mean episode gripper_box: 0.3979
+        Mean episode no_floor_collision: 0.3848
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.1372
+--------------------------------------------------------------------------------
+                         Iteration time: 0.50s
+                           Time elapsed: 0:00:47
+                                    ETA: 0:00:05
+
+################################################################################
+                           Learning iteration 90/101
+
+                            Total steps: 232960
+                       Steps per second: 5318
+                        Collection time: 0.345s
+                          Learning time: 0.136s
+                        Mean value loss: 74.8880
+                    Mean surrogate loss: -0.0133
+                      Mean entropy loss: -11.5712
+                            Mean reward: 269.63
+                    Mean episode length: 146.01
+                          Learning rate: 1e-05
+                        Mean policy std: 1.028
+                Mean episode box_target: 0.0098
+               Mean episode gripper_box: 0.4133
+        Mean episode no_floor_collision: 0.5832
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.3139
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:48
+                                    ETA: 0:00:05
+
+################################################################################
+                           Learning iteration 91/101
+
+                            Total steps: 235520
+                       Steps per second: 5123
+                        Collection time: 0.359s
+                          Learning time: 0.140s
+                        Mean value loss: 81.8447
+                    Mean surrogate loss: -0.0118
+                      Mean entropy loss: -11.5715
+                            Mean reward: 274.87
+                    Mean episode length: 144.44
+                          Learning rate: 1e-05
+                        Mean policy std: 1.028
+                Mean episode box_target: 0.0072
+               Mean episode gripper_box: 0.4450
+        Mean episode no_floor_collision: 0.3543
+             Mean episode out_of_bounds: 0.0008
+         Mean episode robot_target_qpos: 0.1749
+--------------------------------------------------------------------------------
+                         Iteration time: 0.50s
+                           Time elapsed: 0:00:48
+                                    ETA: 0:00:04
+
+################################################################################
+                           Learning iteration 92/101
+
+                            Total steps: 238080
+                       Steps per second: 5225
+                        Collection time: 0.355s
+                          Learning time: 0.135s
+                        Mean value loss: 60.3273
+                    Mean surrogate loss: -0.0135
+                      Mean entropy loss: -11.5724
+                            Mean reward: 277.20
+                    Mean episode length: 143.63
+                          Learning rate: 0.0001139
+                        Mean policy std: 1.028
+                Mean episode box_target: 0.0054
+               Mean episode gripper_box: 0.3837
+        Mean episode no_floor_collision: 0.4328
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1725
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:49
+                                    ETA: 0:00:04
+
+################################################################################
+                           Learning iteration 93/101
+
+                            Total steps: 240640
+                       Steps per second: 5322
+                        Collection time: 0.345s
+                          Learning time: 0.136s
+                        Mean value loss: 55.6432
+                    Mean surrogate loss: -0.0110
+                      Mean entropy loss: -11.5689
+                            Mean reward: 278.51
+                    Mean episode length: 147.03
+                          Learning rate: 3.375e-05
+                        Mean policy std: 1.028
+                Mean episode box_target: 0.0059
+               Mean episode gripper_box: 0.3836
+        Mean episode no_floor_collision: 0.4812
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2058
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:49
+                                    ETA: 0:00:03
+
+################################################################################
+                           Learning iteration 94/101
+
+                            Total steps: 243200
+                       Steps per second: 5284
+                        Collection time: 0.349s
+                          Learning time: 0.136s
+                        Mean value loss: 79.7247
+                    Mean surrogate loss: -0.0126
+                      Mean entropy loss: -11.5698
+                            Mean reward: 280.69
+                    Mean episode length: 147.03
+                          Learning rate: 5.063e-05
+                        Mean policy std: 1.028
+                Mean episode box_target: 0.0080
+               Mean episode gripper_box: 0.4737
+        Mean episode no_floor_collision: 0.4379
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2238
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:50
+                                    ETA: 0:00:03
+
+################################################################################
+                           Learning iteration 95/101
+
+                            Total steps: 245760
+                       Steps per second: 5250
+                        Collection time: 0.349s
+                          Learning time: 0.138s
+                        Mean value loss: 58.5461
+                    Mean surrogate loss: -0.0147
+                      Mean entropy loss: -11.5745
+                            Mean reward: 282.20
+                    Mean episode length: 146.41
+                          Learning rate: 1e-05
+                        Mean policy std: 1.029
+                Mean episode box_target: 0.0077
+               Mean episode gripper_box: 0.4034
+        Mean episode no_floor_collision: 0.4020
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1838
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:50
+                                    ETA: 0:00:02
+
+################################################################################
+                           Learning iteration 96/101
+
+                            Total steps: 248320
+                       Steps per second: 5296
+                        Collection time: 0.349s
+                          Learning time: 0.134s
+                        Mean value loss: 53.9590
+                    Mean surrogate loss: -0.0127
+                      Mean entropy loss: -11.5766
+                            Mean reward: 280.92
+                    Mean episode length: 146.41
+                          Learning rate: 1e-05
+                        Mean policy std: 1.029
+                Mean episode box_target: 0.0065
+               Mean episode gripper_box: 0.3753
+        Mean episode no_floor_collision: 0.4531
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.1510
+--------------------------------------------------------------------------------
+                         Iteration time: 0.48s
+                           Time elapsed: 0:00:50
+                                    ETA: 0:00:02
+
+################################################################################
+                           Learning iteration 97/101
+
+                            Total steps: 250880
+                       Steps per second: 5236
+                        Collection time: 0.350s
+                          Learning time: 0.139s
+                        Mean value loss: 52.2441
+                    Mean surrogate loss: -0.0115
+                      Mean entropy loss: -11.5784
+                            Mean reward: 277.61
+                    Mean episode length: 149.38
+                          Learning rate: 1e-05
+                        Mean policy std: 1.029
+                Mean episode box_target: 0.0074
+               Mean episode gripper_box: 0.3752
+        Mean episode no_floor_collision: 0.5020
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.2363
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:51
+                                    ETA: 0:00:01
+
+################################################################################
+                           Learning iteration 98/101
+
+                            Total steps: 253440
+                       Steps per second: 4995
+                        Collection time: 0.359s
+                          Learning time: 0.153s
+                        Mean value loss: 73.2398
+                    Mean surrogate loss: -0.0111
+                      Mean entropy loss: -11.5800
+                            Mean reward: 282.96
+                    Mean episode length: 149.38
+                          Learning rate: 2.25e-05
+                        Mean policy std: 1.029
+                Mean episode box_target: 0.0068
+               Mean episode gripper_box: 0.4744
+        Mean episode no_floor_collision: 0.3895
+             Mean episode out_of_bounds: 0.0000
+         Mean episode robot_target_qpos: 0.1853
+--------------------------------------------------------------------------------
+                         Iteration time: 0.51s
+                           Time elapsed: 0:00:51
+                                    ETA: 0:00:01
+
+################################################################################
+                           Learning iteration 99/101
+
+                            Total steps: 256000
+                       Steps per second: 5211
+                        Collection time: 0.356s
+                          Learning time: 0.135s
+                        Mean value loss: 57.5641
+                    Mean surrogate loss: -0.0148
+                      Mean entropy loss: -11.5821
+                            Mean reward: 277.85
+                    Mean episode length: 148.80
+                          Learning rate: 1e-05
+                        Mean policy std: 1.03
+                Mean episode box_target: 0.0063
+               Mean episode gripper_box: 0.4061
+        Mean episode no_floor_collision: 0.4406
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1910
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:52
+                                    ETA: 0:00:00
+
+################################################################################
+                           Learning iteration 100/101
+
+                            Total steps: 258560
+                       Steps per second: 5267
+                        Collection time: 0.349s
+                          Learning time: 0.137s
+                        Mean value loss: 60.1595
+                    Mean surrogate loss: -0.0110
+                      Mean entropy loss: -11.5844
+                            Mean reward: 279.08
+                    Mean episode length: 147.84
+                          Learning rate: 2.25e-05
+                        Mean policy std: 1.03
+                Mean episode box_target: 0.0082
+               Mean episode gripper_box: 0.4086
+        Mean episode no_floor_collision: 0.4125
+             Mean episode out_of_bounds: 0.0004
+         Mean episode robot_target_qpos: 0.1437
+--------------------------------------------------------------------------------
+                         Iteration time: 0.49s
+                           Time elapsed: 0:00:52
+                                    ETA: 0:00:00
+
+
+============================================================
+  Обучение завершено за 53 с (0.9 мин)
+  Логи и чекпоинты: logs/baseline
+============================================================

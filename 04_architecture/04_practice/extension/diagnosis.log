@@ -1,0 +1,218 @@
+home [ 6.77368034e-01 -1.67799959e-18  3.81908310e-01] [[ 9.73797355e-05  9.91663990e-01  1.28850768e-01]
+ [ 9.99999995e-01 -9.81983171e-05 -1.38777878e-17]
+ [ 1.26529286e-05  1.28850768e-01 -9.91663995e-01]] [ 0.00000000e+00 -3.96892342e+01  2.79696753e-01  2.30129526e+01
+  6.39644691e-01  2.50685716e+00  4.81502486e-04  1.89603905e-02
+ -1.89603905e-02  0.00000000e+00  0.00000000e+00  9.41760000e-01
+  0.00000000e+00  0.00000000e+00  0.00000000e+00]
+pad [ 7.25021712e-01 -4.67227593e-06  3.84419456e-01]
+42 [0.7911 0.1151 0.03  ] [0.7669 0.0886 0.2554]
+43 [0.5111 0.0245 0.03  ] [0.5891 0.0438 0.4084]
+44 [ 0.7312 -0.1141  0.03  ] [0.6925 0.1865 0.3275]
+45 [ 0.5761 -0.09    0.03  ] [ 0.8799 -0.0787  0.2466]
+46 [0.5316 0.1613 0.03  ] [ 0.7287 -0.0479  0.3036]
+47 [ 0.5465 -0.0753  0.03  ] [0.6786 0.0073 0.2844]
+48 [0.7261 0.1725 0.03  ] [ 0.6756 -0.0335  0.3249]
+49 [ 0.5685 -0.095   0.03  ] [ 0.8017 -0.1631  0.3916]
+50 [ 0.6092 -0.0622  0.03  ] [ 0.6786 -0.1198  0.408 ]
+51 [ 0.5004 -0.1349  0.03  ] [ 0.7111 -0.0202  0.3292]
+100 [ 0.7702 -0.155   0.03  ] [ 0.881  -0.0018  0.2873]
+101 [0.6075 0.1747 0.03  ] [0.7504 0.0092 0.4287]
+102 [0.6982 0.17   0.03  ] [ 0.5938 -0.1203  0.3662]
+103 [ 0.6589 -0.1746  0.03  ] [ 0.7936 -0.1655  0.3103]
+104 [ 0.7147 -0.1715  0.03  ] [0.517  0.1993 0.3975]
+105 [ 0.6332 -0.0479  0.03  ] [ 0.8925 -0.183   0.3259]
+106 [0.6835 0.0239 0.03  ] [ 0.6546 -0.1728  0.2853]
+107 [ 0.7047 -0.1086  0.03  ] [0.6733 0.153  0.3038]
+108 [ 0.8291 -0.073   0.03  ] [ 0.8858 -0.0886  0.3485]
+109 [0.5033 0.1093 0.03  ] [0.6093 0.0311 0.2703]
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets:
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+PROJECT/03_intro/05_practice/.venv/lib/python3.12/site-packages/jax/_src/interpreters/xla.py:119: RuntimeWarning: overflow encountered in cast
+  return np.asarray(x, dtypes.canonicalize_dtype(x.dtype))
+seed 42 box [0.7911 0.1151 0.03  ] target [0.7669 0.0886 0.2554]
+0 hand [0. 0. 0.] box [0.791 0.115 0.03 ] gap 0.8 jaw 0.08 ctrl 0.04
+10 hand [0.747 0.092 0.216] box [0.791 0.115 0.03 ] gap 0.192 jaw 0.08 ctrl 0.04
+20 hand [0.791 0.128 0.049] box [0.791 0.115 0.03 ] gap 0.023 jaw 0.08 ctrl 0.04
+30 hand [0.792 0.124 0.037] box [0.791 0.115 0.03 ] gap 0.011 jaw 0.08 ctrl 0.04
+40 hand [0.788 0.124 0.033] box [0.791 0.115 0.03 ] gap 0.01 jaw 0.08 ctrl 0.04
+50 hand [0.788 0.124 0.033] box [0.791 0.115 0.03 ] gap 0.01 jaw 0.08 ctrl 0.04
+60 hand [0.788 0.124 0.033] box [0.791 0.115 0.03 ] gap 0.01 jaw 0.08 ctrl 0.04
+70 hand [0.788 0.124 0.033] box [0.791 0.115 0.03 ] gap 0.01 jaw 0.08 ctrl 0.04
+80 hand [0.788 0.124 0.033] box [0.791 0.115 0.03 ] gap 0.01 jaw 0.08 ctrl 0.04
+90 hand [0.788 0.124 0.033] box [0.791 0.115 0.03 ] gap 0.01 jaw 0.08 ctrl 0.04
+100 hand [0.788 0.124 0.033] box [0.791 0.115 0.03 ] gap 0.01 jaw 0.08 ctrl 0.04
+110 hand [0.788 0.124 0.033] box [0.791 0.115 0.03 ] gap 0.01 jaw 0.08 ctrl 0.04
+120 hand [0.788 0.124 0.033] box [0.791 0.115 0.03 ] gap 0.01 jaw 0.08 ctrl 0.04
+130 hand [0.788 0.124 0.033] box [0.791 0.115 0.03 ] gap 0.01 jaw 0.08 ctrl 0.04
+140 hand [0.788 0.124 0.033] box [0.791 0.115 0.03 ] gap 0.01 jaw 0.08 ctrl 0.04
+150 hand [0.788 0.124 0.033] box [0.791 0.115 0.03 ] gap 0.01 jaw 0.08 ctrl 0.04
+{'seed': 42, 'steps': 150, 'reward': 801.097, 'success': 0, 'grasp': 0, 'distance_m': 0.228262, 'peak_z': 0.03, 'min_gap': 0.009641, 'reached': 1, 'lift_8cm': 0, 'closed': 0, 'final_width': 0.079994}
+{'seed': 43, 'steps': 150, 'reward': 653.339, 'success': 0, 'grasp': 0, 'distance_m': 0.386909, 'peak_z': 0.03, 'min_gap': 0.010048, 'reached': 1, 'lift_8cm': 0, 'closed': 0, 'final_width': 0.079995}
+{'seed': 44, 'steps': 150, 'reward': 646.909, 'success': 0, 'grasp': 0, 'distance_m': 0.424743, 'peak_z': 0.03, 'min_gap': 0.002871, 'reached': 1, 'lift_8cm': 0, 'closed': 0, 'final_width': 0.079988}
+{'seed': 45, 'steps': 150, 'reward': 661.118, 'success': 0, 'grasp': 0, 'distance_m': 0.373317, 'peak_z': 0.03, 'min_gap': 0.010688, 'reached': 1, 'lift_8cm': 0, 'closed': 0, 'final_width': 0.079994}
+{'seed': 46, 'steps': 150, 'reward': 655.185, 'success': 0, 'grasp': 0, 'distance_m': 0.396871, 'peak_z': 0.03, 'min_gap': 0.005563, 'reached': 1, 'lift_8cm': 0, 'closed': 0, 'final_width': 0.079974}
+{'seed': 47, 'steps': 150, 'reward': 588.62, 'success': 0, 'grasp': 0, 'distance_m': 0.298338, 'peak_z': 0.03, 'min_gap': 0.012361, 'reached': 0, 'lift_8cm': 0, 'closed': 0, 'final_width': 0.079993}
+{'seed': 48, 'steps': 150, 'reward': 653.597, 'success': 0, 'grasp': 0, 'distance_m': 0.363256, 'peak_z': 0.03, 'min_gap': 0.009837, 'reached': 1, 'lift_8cm': 0, 'closed': 0, 'final_width': 0.080005}
+{'seed': 49, 'steps': 150, 'reward': 638.538, 'success': 0, 'grasp': 0, 'distance_m': 0.435645, 'peak_z': 0.03, 'min_gap': 0.008956, 'reached': 1, 'lift_8cm': 0, 'closed': 0, 'final_width': 0.079999}
+{'seed': 50, 'steps': 150, 'reward': 663.069, 'success': 0, 'grasp': 0, 'distance_m': 0.388672, 'peak_z': 0.03, 'min_gap': 0.008209, 'reached': 1, 'lift_8cm': 0, 'closed': 0, 'final_width': 0.079994}
+{'seed': 51, 'steps': 150, 'reward': 579.881, 'success': 0, 'grasp': 0, 'distance_m': 0.383556, 'peak_z': 0.03, 'min_gap': 0.014663, 'reached': 0, 'lift_8cm': 0, 'closed': 0, 'final_width': 0.079982}
+my_first_run 10 {'steps': 150.0, 'reward': 654.1353, 'success': 0.0, 'grasp': 0.0, 'distance_m': 0.36796, 'peak_z': 0.03, 'min_gap': 0.00928, 'reached': 0.8, 'lift_8cm': 0.0, 'closed': 0.0, 'final_width': 0.07999}
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets:
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+seed 42 box [0.7911 0.1151 0.03  ] target [0.7669 0.0886 0.2554]
+0 hand [0. 0. 0.] box [0.791 0.115 0.03 ] gap 0.8 jaw 0.08 ctrl 0.04
+10 hand [0.71  0.074 0.16 ] box [0.791 0.115 0.03 ] gap 0.159 jaw 0.0063 ctrl 0.0
+20 hand [0.754 0.122 0.04 ] box [0.794 0.115 0.031] gap 0.042 jaw -0.0036 ctrl 0.0
+30 hand [0.769 0.13  0.012] box [0.813 0.115 0.029] gap 0.05 jaw 0.0001 ctrl 0.0
+40 hand [0.788 0.133 0.014] box [0.822 0.11  0.03 ] gap 0.044 jaw 0.0075 ctrl 0.0
+50 hand [0.805 0.135 0.015] box [0.835 0.1   0.03 ] gap 0.048 jaw 0.0076 ctrl 0.0
+60 hand [0.818 0.131 0.016] box [0.838 0.097 0.03 ] gap 0.042 jaw 0.0048 ctrl 0.0
+70 hand [0.826 0.127 0.015] box [0.841 0.093 0.03 ] gap 0.04 jaw -0.0016 ctrl 0.0
+80 hand [0.83  0.122 0.015] box [0.844 0.089 0.03 ] gap 0.039 jaw -0.0035 ctrl 0.0
+90 hand [0.833 0.116 0.015] box [0.848 0.082 0.03 ] gap 0.039 jaw -0.0029 ctrl 0.0
+100 hand [0.836 0.109 0.016] box [0.853 0.075 0.03 ] gap 0.04 jaw -0.0012 ctrl 0.0
+110 hand [0.839 0.101 0.016] box [0.858 0.068 0.03 ] gap 0.04 jaw -0.0003 ctrl 0.0
+120 hand [0.842 0.093 0.016] box [0.863 0.063 0.03 ] gap 0.04 jaw -0.0011 ctrl 0.0
+130 hand [0.845 0.084 0.016] box [0.87  0.054 0.03 ] gap 0.041 jaw -0.001 ctrl 0.0
+140 hand [0.849 0.075 0.018] box [0.876 0.046 0.03 ] gap 0.042 jaw 0.001 ctrl 0.0
+150 hand [0.858 0.06  0.025] box [0.893 0.029 0.031] gap 0.047 jaw 0.0017 ctrl 0.0
+{'seed': 42, 'steps': 150, 'reward': 458.64, 'success': 0, 'grasp': 0, 'distance_m': 0.264331, 'peak_z': 0.033533, 'min_gap': 0.039049, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': 0.001697}
+{'seed': 43, 'steps': 150, 'reward': 453.812, 'success': 0, 'grasp': 0, 'distance_m': 0.467285, 'peak_z': 0.036197, 'min_gap': 0.035535, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': 0.000972}
+{'seed': 44, 'steps': 150, 'reward': 474.941, 'success': 0, 'grasp': 0, 'distance_m': 0.450489, 'peak_z': 0.030087, 'min_gap': 0.035749, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': -0.000822}
+{'seed': 45, 'steps': 150, 'reward': 469.688, 'success': 0, 'grasp': 0, 'distance_m': 0.381736, 'peak_z': 0.030092, 'min_gap': 0.034233, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': -0.011192}
+{'seed': 46, 'steps': 150, 'reward': 476.36, 'success': 0, 'grasp': 0, 'distance_m': 0.404767, 'peak_z': 0.030295, 'min_gap': 0.037333, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': -3e-05}
+{'seed': 47, 'steps': 150, 'reward': 300.224, 'success': 0, 'grasp': 0, 'distance_m': 0.35743, 'peak_z': 0.039305, 'min_gap': 0.035137, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': -0.00312}
+{'seed': 48, 'steps': 150, 'reward': 398.126, 'success': 0, 'grasp': 0, 'distance_m': 0.382531, 'peak_z': 0.039111, 'min_gap': 0.031087, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': 0.003787}
+{'seed': 49, 'steps': 150, 'reward': 469.103, 'success': 0, 'grasp': 0, 'distance_m': 0.436982, 'peak_z': 0.030067, 'min_gap': 0.03423, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': -0.011047}
+{'seed': 50, 'steps': 150, 'reward': 482.357, 'success': 0, 'grasp': 0, 'distance_m': 0.387241, 'peak_z': 0.030192, 'min_gap': 0.034263, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': -0.008961}
+{'seed': 51, 'steps': 150, 'reward': 440.032, 'success': 0, 'grasp': 0, 'distance_m': 0.383556, 'peak_z': 0.03, 'min_gap': 0.036823, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': -0.001647}
+baseline_full 10 {'steps': 150.0, 'reward': 442.3283, 'success': 0.0, 'grasp': 0.0, 'distance_m': 0.39163, 'peak_z': 0.03289, 'min_gap': 0.03534, 'reached': 0.0, 'lift_8cm': 0.0, 'closed': 1.0, 'final_width': -0.00304}
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets:
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+seed 42 box [0.7911 0.1151 0.03  ] target [0.7669 0.0886 0.2554]
+0 hand [0. 0. 0.] box [0.791 0.115 0.03 ] gap 0.8 jaw 0.08 ctrl 0.04
+10 hand [0.701 0.08  0.159] box [0.791 0.115 0.03 ] gap 0.162 jaw 0.0064 ctrl 0.0
+20 hand [0.739 0.111 0.048] box [0.791 0.115 0.03 ] gap 0.055 jaw 0.0005 ctrl 0.0
+30 hand [0.755 0.112 0.03 ] box [0.796 0.115 0.03 ] gap 0.041 jaw -0.0002 ctrl 0.0
+40 hand [0.769 0.115 0.033] box [0.807 0.118 0.03 ] gap 0.039 jaw 0.0002 ctrl 0.0
+50 hand [0.778 0.12  0.034] box [0.815 0.119 0.031] gap 0.037 jaw 0.0004 ctrl 0.0
+60 hand [0.784 0.122 0.037] box [0.819 0.122 0.03 ] gap 0.036 jaw 0.0001 ctrl 0.0
+70 hand [0.793 0.125 0.043] box [0.828 0.124 0.032] gap 0.037 jaw 0.0003 ctrl 0.0
+80 hand [0.796 0.13  0.045] box [0.83  0.126 0.032] gap 0.037 jaw 0.0003 ctrl 0.0
+90 hand [0.795 0.136 0.045] box [0.83  0.128 0.032] gap 0.039 jaw 0.0005 ctrl 0.0
+100 hand [0.79  0.134 0.05 ] box [0.826 0.128 0.031] gap 0.041 jaw -0.0004 ctrl 0.0
+110 hand [0.78  0.135 0.046] box [0.824 0.128 0.03 ] gap 0.047 jaw 0.0 ctrl 0.0
+120 hand [0.772 0.132 0.046] box [0.824 0.128 0.03 ] gap 0.054 jaw 0.0 ctrl 0.0
+130 hand [0.76  0.128 0.046] box [0.824 0.128 0.03 ] gap 0.066 jaw 0.0 ctrl 0.0
+140 hand [0.749 0.121 0.05 ] box [0.824 0.128 0.03 ] gap 0.077 jaw 0.0 ctrl 0.0
+150 hand [0.734 0.119 0.049] box [0.824 0.128 0.03 ] gap 0.092 jaw 0.0 ctrl 0.0
+{'seed': 42, 'steps': 150, 'reward': 470.553, 'success': 0, 'grasp': 0, 'distance_m': 0.235744, 'peak_z': 0.032291, 'min_gap': 0.035518, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': 5e-06}
+{'seed': 43, 'steps': 150, 'reward': 453.775, 'success': 0, 'grasp': 0, 'distance_m': 0.389048, 'peak_z': 0.030404, 'min_gap': 0.033248, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': -6e-06}
+{'seed': 44, 'steps': 150, 'reward': 479.419, 'success': 0, 'grasp': 0, 'distance_m': 0.522811, 'peak_z': 0.034726, 'min_gap': 0.037301, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': 3e-06}
+{'seed': 45, 'steps': 150, 'reward': 475.187, 'success': 0, 'grasp': 0, 'distance_m': 0.373414, 'peak_z': 0.03, 'min_gap': 0.039489, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': -2e-06}
+{'seed': 46, 'steps': 150, 'reward': 482.653, 'success': 0, 'grasp': 0, 'distance_m': 0.420543, 'peak_z': 0.030701, 'min_gap': 0.031275, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': 0.013515}
+{'seed': 47, 'steps': 150, 'reward': 457.425, 'success': 0, 'grasp': 0, 'distance_m': 0.308171, 'peak_z': 0.030434, 'min_gap': 0.038592, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': 6.3e-05}
+{'seed': 48, 'steps': 150, 'reward': 474.631, 'success': 0, 'grasp': 0, 'distance_m': 0.413793, 'peak_z': 0.033209, 'min_gap': 0.036096, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': 3e-06}
+{'seed': 49, 'steps': 150, 'reward': 467.301, 'success': 0, 'grasp': 0, 'distance_m': 0.435684, 'peak_z': 0.03, 'min_gap': 0.038371, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': 1.1e-05}
+{'seed': 50, 'steps': 150, 'reward': 473.457, 'success': 0, 'grasp': 0, 'distance_m': 0.394338, 'peak_z': 0.031074, 'min_gap': 0.040563, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': -9.3e-05}
+{'seed': 51, 'steps': 150, 'reward': 448.151, 'success': 0, 'grasp': 0, 'distance_m': 0.389059, 'peak_z': 0.03026, 'min_gap': 0.043622, 'reached': 0, 'lift_8cm': 0, 'closed': 1, 'final_width': 1.2e-05}
+floor_strong 10 {'steps': 150.0, 'reward': 468.2552, 'success': 0.0, 'grasp': 0.0, 'distance_m': 0.38826, 'peak_z': 0.03131, 'min_gap': 0.03741, 'reached': 0.0, 'lift_8cm': 0.0, 'closed': 1.0, 'final_width': 0.00135}

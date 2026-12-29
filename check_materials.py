@@ -8,8 +8,8 @@ from urllib.parse import unquote, urlsplit
 root = Path(__file__).resolve().parent
 practice = root / '03_intro/05_practice'
 project = root / '04_architecture/04_practice'
-sources = [root / 'README.md', root / 'PROGRESS.md']
-for directory in root.glob('0[1-4]_*'):
+sources = [root / 'README.md', root / 'PROGRESS.md', root / 'COURSE.md']
+for directory in root.glob('[0-9][0-9]_*'):
     for path in directory.rglob('*.md'):
         if not any(item.startswith('.') or item in {'node_modules', 'logs'} for item in path.relative_to(root).parts):
             sources.append(path)
@@ -23,6 +23,8 @@ for doc in sources:
         path = (doc.parent / unquote(url.path)).resolve()
         if url.scheme or url.netloc or not path.is_relative_to(root) or not path.exists():
             raise ValueError(f'{doc.relative_to(root)} → {target}')
+        if url.fragment and f'id="{url.fragment}"' not in path.read_text():
+            raise ValueError(f'Нет раздела {target}')
         links += 1
 print(f'Проверено Markdown-файлов: {len(sources)}, локальных ссылок: {links}')
 

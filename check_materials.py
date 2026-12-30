@@ -73,3 +73,9 @@ for split,n,frames in (("train_1k",1000,44699),("eval",200,9079)):
     info = json.loads((four/"dataset"/split/"meta/info.json").read_text())
     assert info["total_episodes"] == n and info["total_frames"] == frames
     assert info["features"]["observation.proprio"]["shape"] == [16]
+
+# Итоговый проект имеет собственную опись, модели и проверку контактов.
+if __name__ == "__main__":
+    import subprocess
+    import sys
+    subprocess.run([sys.executable, "verify_release.py"], cwd=root/"07_final/project", check=True)

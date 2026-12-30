@@ -164,6 +164,9 @@
 - 111. [Обратная связь и воспроизводимость](06_testing/05_practice/guide.md#lesson-111)
 
 ## 07 · Итоговый проект. От эксперта к политике по камере
+
+[Решение с UR5e](07_final/project/README.md) · [Как измерить мягкость касания](07_final/project/REPORT.md) · [Воспроизведение](07_final/project/REPRODUCE.md)
+
 - 112. [Старт проекта](07_final/01_project/guide.md#lesson-112)
 - 113. [RL-эксперт и демонстрации](07_final/01_project/guide.md#lesson-113)
 - 114. [Постановка эксперимента](07_final/01_project/guide.md#lesson-114)
